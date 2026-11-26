@@ -2546,7 +2546,7 @@
 					"/",
 					"aim-9g",
 					"mk77",
-					"mk77",
+					"mk81",
 					"mk77",
 					"aim-9g",
 					"/",
@@ -2630,6 +2630,32 @@
 			}
 		],
 		"squadron": true
+	},
+    {
+		"id": "av-8a",
+		"name": "AV-8A",
+		"country": "USA",
+		"rank": 6,
+		"br": 9.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 5.9,
+				"icons": [
+					"/",
+					"/",
+					"aim-9g",
+					"mk77",
+					"mk81",
+					"mk77",
+					"aim-9g",
+					"/",
+					"/"
+				],
+				"bombs": ["Mk 77 x3"]
+			}
+		]
 	},
 	{
 		"id": "a-10a",

@@ -1,0 +1,2412 @@
+[
+	{
+		"id": "ki-45-tei",
+		"name": "Ki-45 tei",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"army-250",
+					"/",
+					"army-250",
+					"/",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Army 250 x2"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Army 250 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "b5n2",
+		"name": "B5N2",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "d3a1",
+		"name": "D3A1",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"navy-60",
+					"navy-250-25",
+					"navy-60",
+					"/",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Navy 250-25 x1 + Navy 60 x2"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Navy 250-25 x1 + Navy 60 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "b6n1-mod-11",
+		"name": "B6N1 Mod. 11",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-32",
+		"name": "Ki-32",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x1"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Army 50 x5",
+					"Army 50 x4"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-21-ia",
+		"name": "Ki-21-Ia",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 5,
+				"reward": 8.5,
+				"icons": [
+					"/",
+					"/",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"/",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5"
+				]
+			}
+		]
+	},
+	{
+		"id": "h6k4",
+		"name": "H6K4",
+		"country": "Japan",
+		"rank": 1,
+		"br": 1.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"navy-800",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Navy 800 x1",
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "b6n2-mod-12",
+		"name": "B6N2 Mod. 12",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "b6n2a-mod-12",
+		"name": "B6N2a Mod. 12",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "d4y1",
+		"name": "D4Y1",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"/",
+					"army-500",
+					"/",
+					"/",
+					"/",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Army 500 x1"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Army 500 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "d4y3-ko",
+		"name": "D4Y3 Ko",
+		"country": "Japan",
+		"rank": 2,
+		"br": 3.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"navy-250-25-green",
+					"navy-250-25-green",
+					"navy-250-25-green",
+					"/",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"Navy 250-25 x3"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"Navy 250-25 x3"
+				]
+			}
+		]
+	},
+	{
+		"id": "g4m1",
+		"name": "G4M1",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"/",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"Navy 60 x5",
+					"Navy 60 x5",
+					"Navy 60 x2"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"Navy 60 x9",
+					"Navy 60 x3"
+				]
+			}
+		]
+	},
+	{
+		"id": "h8k2",
+		"name": "H8K2",
+		"country": "Japan",
+		"rank": 2,
+		"br": 3.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 9.2,
+				"icons": [
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"/",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25"
+				],
+				"bombs": [
+					"Navy 250-25 x4",
+					"Navy 250-25 x4"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-49-i",
+		"name": "Ki-49-I",
+		"country": "Japan",
+		"rank": 2,
+		"br": 3.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"Army 50 x9",
+					"Army 50 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-49-iia",
+		"name": "Ki-49-IIa",
+		"country": "Japan",
+		"rank": 2,
+		"br": 3.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"Army 50 x9",
+					"Army 50 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "me-210-v22",
+		"name": "Me 210 V22",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"sc50",
+					"sc50-8x",
+					"sc50",
+					"/",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"SC50 x5",
+					"SC50 x5"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"SC50 x9",
+					"SB200 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "h8k3",
+		"name": "H8K3",
+		"country": "Japan",
+		"rank": 2,
+		"br": 4.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"/",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Navy 250-25 x4",
+					"Navy 250-25 x4"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Navy 250-25 x6",
+					"Navy 250-25 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-48-ii-otsu",
+		"name": "Ki-48-II otsu",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.3,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50",
+					"/",
+					"army-50",
+					"army-50",
+					"army-50",
+					"army-50"
+				],
+				"bombs": [
+					"Army 50 x5",
+					"Army 50 x3"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-21-i-hei",
+		"name": "Ki-21-I hei",
+		"country": "Japan",
+		"rank": 2,
+		"br": 2.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 5,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"army-50-4x",
+					"/",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4",
+					"Army 50 x4"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5",
+					"Army 50 x5"
+				]
+			}
+		]
+	},
+	{
+		"id": "firefly-f-i-japan",
+		"name": "Firefly F I",
+		"country": "Japan",
+		"rank": 3,
+		"br": 3.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"mc-1000",
+					"/",
+					"mc-1000",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"M.C.1000 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "p1y1-mod-11",
+		"name": "P1Y1 mod.11",
+		"country": "Japan",
+		"rank": 3,
+		"br": 3.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"/",
+					"navy-800",
+					"/",
+					"/",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": [
+					"Navy 800 x1"
+				],
+				"minBr": 3.7,
+				"bombsHigh": [
+					"Navy 800 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "b7a2",
+		"name": "B7A2",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"/",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Navy 60 x9",
+					"Navy 60 x1"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Navy 60 x10"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-49-iib",
+		"name": "Ki-49-IIb",
+		"country": "Japan",
+		"rank": 3,
+		"br": 3.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"/",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100"
+				],
+				"bombs": [
+					"Army 100 x6",
+					"Army 100 x4"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-49-iib-l",
+		"name": "Ki-49-IIb/L",
+		"country": "Japan",
+		"rank": 3,
+		"br": 3.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"/",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100",
+					"army-100"
+				],
+				"bombs": [
+					"Army 100 x6",
+					"Army 100 x4"
+				]
+			}
+		]
+	},
+	{
+		"id": "g5n1",
+		"name": "G5N1",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 6.9,
+				"icons": [
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"/",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Navy 250-25 x4",
+					"Navy 250-25 x4",
+					"Navy 250-25 x4"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Navy 250-25 x6",
+					"Navy 250-25 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-67-i-ko",
+		"name": "Ki-67-I Ko",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"/",
+					"/"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Army 50 x9",
+					"Army 50 x6"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Army 50 x13",
+					"Army 50 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "ki-67-i-otsu",
+		"name": "Ki-67-I otsu",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"army-50-3x",
+					"/",
+					"/"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Army 50 x9",
+					"Army 50 x6"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Army 50 x13",
+					"Army 50 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "sb2c-5",
+		"name": "SB2C-5",
+		"country": "Japan",
+		"rank": 3,
+		"br": 3.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"an-m65a1-teal",
+					"an-m66a2-blue",
+					"an-m65a1-teal",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"AN-M66A2 x1",
+					"AN-M65A1 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"gunpod-old",
+					"an-m66a2-blue",
+					"gunpod-old",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"AN-M66A2 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "b7a2-homare",
+		"name": "B7A2 (Homare 23)",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"/",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60",
+					"navy-60"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Navy 60 x9",
+					"Navy 60 x1"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Navy 60 x10"
+				]
+			}
+		]
+	},
+	{
+		"id": "b-26b-japan",
+		"name": "B-26B",
+		"country": "Japan",
+		"rank": 3,
+		"br": 4.3,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"hvar-2x",
+					"hvar-2x",
+					"hvar-big",
+					"gunpod-old",
+					"o-250-4x",
+					"gunpod-old",
+					"hvar-big",
+					"hvar-2x",
+					"hvar-2x"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"O-250 x4 + HVAR x2",
+					"HVAR x8"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"O-250 x4 + HVAR x10"
+				]
+			}
+		]
+	},
+	{
+		"id": "g8n1",
+		"name": "G8N1",
+		"country": "Japan",
+		"rank": 4,
+		"br": 6.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 9.2,
+				"icons": [
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"/",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25",
+					"navy-250-25"
+				],
+				"bombs": [
+					"Navy 250-25 x8"
+				]
+			}
+		]
+	},
+	{
+		"id": "b-17e-japan",
+		"name": "B-17E",
+		"country": "Japan",
+		"rank": 4,
+		"br": 4.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 7.3,
+				"icons": [
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"/",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1",
+					"an-m64a1"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"AN-M64A1 x3",
+					"AN-M64A1 x3",
+					"AN-M64A1 x3",
+					"AN-M64A1 x3"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"AN-M65A1 x5",
+					"AN-M65A1 x5",
+					"AN-M64A1 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-84g-21-re-japan",
+		"name": "F-84G-21-RE",
+		"country": "Japan",
+		"rank": 5,
+		"br": 7.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"hvar-6x",
+					"hvar-3x",
+					"hvar-3x",
+					"an-m65a1-blue",
+					"/",
+					"an-m65a1-blue",
+					"hvar-3x",
+					"hvar-3x",
+					"hvar-6x"
+				],
+				"maxBr": 7.7,
+				"bombs": [
+					"AN-M65A1 x2 + HVAR x22",
+					"HVAR x2"
+				],
+				"minBr": 8.0,
+				"bombsHigh": [
+					"AN-M65A1 x2 + HVAR x24"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-1",
+		"name": "F-1",
+		"country": "Japan",
+		"rank": 6,
+		"br": 10.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.3,
+				"icons": [
+					"/",
+					"aim-9p-red",
+					"aim-9p-red",
+					"mk82-2x",
+					"mk82-4x",
+					"mk82-2x",
+					"mk82-2x",
+					"aim-9p-red",
+					"/"
+				],
+				"bombs": [
+					"Mk 82 x10"
+				]
+			}
+		]
+	},
+	{
+		"id": "alpha-jet-a-japan",
+		"name": "Alpha Jet A",
+		"country": "Japan",
+		"rank": 6,
+		"br": 9.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.0,
+				"icons": [
+					"/",
+					"/",
+					"m116a2",
+					"m116a2",
+					"gunpod",
+					"m116a2",
+					"m116a2",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"M116A2 x2",
+					"M116A2 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 7.6,
+				"icons": [
+					"/",
+					"/",
+					"droptank",
+					"m116a2",
+					"gunpod",
+					"m116a2",
+					"droptank",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"M116A2 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "alpha-jet-th",
+		"name": "Alpha Jet TH",
+		"country": "Japan",
+		"rank": 6,
+		"br": 10.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.0,
+				"icons": [
+					"/",
+					"/",
+					"m116a2",
+					"m116a2",
+					"gunpod",
+					"m116a2",
+					"m116a2",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"M116A2 x2",
+					"M116A2 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 7.6,
+				"icons": [
+					"/",
+					"/",
+					"aim-9l",
+					"m116a2",
+					"gunpod",
+					"m116a2",
+					"aim-9l",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"M116A2 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "a-4ptm",
+		"name": "A-4PTM",
+		"country": "Japan",
+		"rank": 6,
+		"br": 9.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 3.5,
+				"icons": [
+					"/",
+					"mk77-red-dark",
+					"mk77-red-dark-2x",
+					"/",
+					"mk77-red-3x",
+					"/",
+					"mk77-red-dark-2x",
+					"mk77-red-dark",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x3",
+					"Mk 77 x3"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 4.1,
+				"icons": [
+					"/",
+					"mk77-red-dark",
+					"aim-9p",
+					"/",
+					"mk77-red-3x",
+					"/",
+					"mk77-red-dark-2x",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x3"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.9,
+				"icons": [
+					"/",
+					"/",
+					"aim-9p",
+					"/",
+					"mk77-red-3x",
+					"/",
+					"aim-9p",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x3"
+				]
+			}
+		]
+	},
+	{
+		"id": "av-8s",
+		"name": "AV-8S",
+		"country": "Japan",
+		"rank": 6,
+		"br": 9.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.8,
+				"icons": [
+					"/",
+					"/",
+					"aim-9l",
+					"mk77",
+					"mk81",
+					"mk77",
+					"aim-9l",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x2 + Mk 81 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-4ej",
+		"name": "F-4EJ",
+		"country": "Japan",
+		"rank": 7,
+		"br": 11.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"mk82-6x",
+					"m117-3x",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"m117-3x",
+					"mk82-6x"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2 + M117 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"gcs-1-1-3x",
+					"gcs-1-1-3x",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"gcs-1-1-3x",
+					"gcs-1-1-3x"
+				],
+				"bombs": [
+					"GCS-1-1 x10",
+					"GCS-1-1 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "a-7e-japan",
+		"name": "A-7E",
+		"country": "Japan",
+		"rank": 7,
+		"br": 10.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.1,
+				"icons": [
+					"mk77-red",
+					"mk77-red",
+					"mk77-red",
+					"aim-9l",
+					"/",
+					"aim-9l",
+					"mk77-red",
+					"mk77-red",
+					"mk77-red"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x3"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 7.6,
+				"icons": [
+					"/",
+					"mk77-red",
+					"pod-green",
+					"aim-9l",
+					"/",
+					"aim-9l",
+					"mk77-red",
+					"mk77-red",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x3"
+				]
+			}
+		]
+	},
+	{
+		"id": "av-8s-late",
+		"name": "AV-8S Late",
+		"country": "Japan",
+		"rank": 7,
+		"br": 11.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 7.3,
+				"icons": [
+					"/",
+					"/",
+					"aim-9l-2x",
+					"mk77-green",
+					"mk81",
+					"mk77-green",
+					"aim-9l-2x",
+					"/",
+					"/"
+				],
+				"bombs": [
+					"Mk 77 x2 + Mk 81 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-5a-japan",
+		"name": "F-5A",
+		"country": "Japan",
+		"rank": 7,
+		"br": 10.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9l",
+					"blu-1",
+					"blu-1",
+					"droptank",
+					"blu-1",
+					"blu-1",
+					"aim-9l",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2",
+					"BLU-1 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"/",
+					"aim-9l",
+					"/",
+					"mk83",
+					"mk84",
+					"mk83",
+					"m117",
+					"aim-9l",
+					"/"
+				],
+				"bombs": [
+					"Mk 84 x1 + Mk 83 x2 + M117 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-5t-scu",
+		"name": "F-5T SCU",
+		"country": "Japan",
+		"rank": 7,
+		"br": 11.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9m",
+					"blu-1",
+					"blu-1",
+					"droptank",
+					"blu-1",
+					"blu-1",
+					"aim-9m",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2",
+					"BLU-1 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.2,
+				"icons": [
+					"/",
+					"aim-9m",
+					"mk82",
+					"mk83",
+					"mk84",
+					"mk83",
+					"mk82",
+					"aim-9m",
+					"/"
+				],
+				"bombs": [
+					"Mk 84 x1 + Mk 83 x2 + Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-5e-fcu",
+		"name": "F-5E FCU",
+		"country": "Japan",
+		"rank": 7,
+		"br": 11.3,
+		"premium": false,
+		"squadron": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9l",
+					"aim-9m",
+					"blu-1",
+					"blu-1",
+					"blu-1",
+					"blu-1",
+					"aim-9l",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2",
+					"BLU-1 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"/",
+					"aim-9l",
+					"aim-9m",
+					"blu-1",
+					"pod-green",
+					"blu-1",
+					"aim-9m",
+					"aim-9l",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "hawk-209",
+		"name": "Hawk 209",
+		"country": "Japan",
+		"rank": 7,
+		"br": 10.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 9.9,
+				"icons": [
+					"/",
+					"aim-9l",
+					"mk83-brown",
+					"mk83-brown",
+					"mk83-brown",
+					"mk83-brown",
+					"mk83-brown",
+					"aim-9l",
+					"/"
+				],
+				"bombs": [
+					"Mk 83 x5"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-4ej-adtw",
+		"name": "F-4EJ ADTW",
+		"country": "Japan",
+		"rank": 7,
+		"br": 11.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.8,
+				"icons": [
+					"mk82-6x",
+					"m117-3x",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"m117-3x",
+					"mk82-6x"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2 + M117 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.6,
+				"icons": [
+					"mk82-6x",
+					"/",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"/",
+					"mk82-6x"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-4ej-kai",
+		"name": "F-4EJ Kai",
+		"country": "Japan",
+		"rank": 8,
+		"br": 12.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"mk82-6x",
+					"m117-3x",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"m117-3x",
+					"mk82-6x"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2 + M117 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"mk82-6x",
+					"/",
+					"aim-9l-2x",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9l-2x",
+					"/",
+					"mk82-6x"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-15j",
+		"name": "F-15J",
+		"country": "Japan",
+		"rank": 8,
+		"br": 13.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.8,
+				"icons": [
+					"aim-9j",
+					"blu-27-3x",
+					"aim-9j",
+					"aim-7f",
+					"aim-7f",
+					"blu-27-3x",
+					"aim-7f",
+					"aim-7f",
+					"aim-9j",
+					"blu-27-3x",
+					"aim-9j"
+				],
+				"bombs": [
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x1"
+				]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"aim-9j",
+					"blu-27-3x",
+					"aim-9j",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9j",
+					"blu-27-3x",
+					"aim-9j"
+				],
+				"bombs": [
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"aim-9j",
+					"mk82-6x",
+					"aim-9j",
+					"aim-7f",
+					"aim-7f",
+					"droptank",
+					"aim-7f",
+					"aim-7f",
+					"aim-9j",
+					"mk82-6x",
+					"aim-9j"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-15j-m",
+		"name": "F-15J(M)",
+		"country": "Japan",
+		"rank": 8,
+		"br": 14.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.8,
+				"icons": [
+					"aim-9j",
+					"blu-27-3x",
+					"aim-7m",
+					"aam-4",
+					"aam-4",
+					"blu-27-3x",
+					"aam-4",
+					"aam-4",
+					"aim-7m",
+					"blu-27-3x",
+					"aim-9j"
+				],
+				"bombs": [
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x1"
+				]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"aim-9j",
+					"blu-27-3x",
+					"aim-7m",
+					"aam-4",
+					"aam-4",
+					"droptank",
+					"aam-4",
+					"aam-4",
+					"aim-7m",
+					"blu-27-3x",
+					"aim-9j"
+				],
+				"bombs": [
+					"BLU-27 x2",
+					"BLU-27 x2",
+					"BLU-27 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"aim-9j",
+					"mk82-6x",
+					"aim-7m",
+					"aam-4",
+					"aam-4",
+					"droptank",
+					"aam-4",
+					"aam-4",
+					"aim-7m",
+					"mk82-6x",
+					"aim-9j"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-16aj",
+		"name": "F-16AJ",
+		"country": "Japan",
+		"rank": 8,
+		"br": 12.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"mk84",
+					"mk82-6x",
+					"droptank",
+					"mk82-6x",
+					"mk84",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"Mk 84 x1 + Mk 82 x6",
+					"Mk 84 x1 + Mk 82 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"aim-7f",
+					"mk82-6x",
+					"droptank",
+					"mk82-6x",
+					"aim-7f",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"Mk 82 x10",
+					"Mk 82 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-2a",
+		"name": "F-2A",
+		"country": "Japan",
+		"rank": 8,
+		"br": 14.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"gcs-1-1-3x",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"/",
+					"/",
+					"/",
+					"gcs-1-1-3x",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"GBU-64 x1 + GCS-1-1 x6",
+					"GBU-64 x1 + GCS-1-1 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"aam-4",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"/",
+					"/",
+					"/",
+					"gcs-1-1-3x",
+					"aam-4",
+					"aam-4",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"GBU-64 x1 + GCS-1-1 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-5th-tcu",
+		"name": "F-5TH TCU",
+		"country": "Japan",
+		"rank": 8,
+		"br": 13.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9m",
+					"blu-1",
+					"blu-1",
+					"droptank",
+					"blu-1",
+					"blu-1",
+					"aim-9m",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2",
+					"BLU-1 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"/",
+					"aim-9m",
+					"derby",
+					"blu-1",
+					"droptank",
+					"blu-1",
+					"derby",
+					"aim-9m",
+					"/"
+				],
+				"bombs": [
+					"BLU-1 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-16a-ocu",
+		"name": "F-16A OCU",
+		"country": "Japan",
+		"rank": 8,
+		"br": 13.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"aim-9m",
+					"aim-7f",
+					"mk82-3x",
+					"mk82-3x",
+					"/",
+					"droptank",
+					"mk84",
+					"aim-7f",
+					"aim-7f",
+					"aim-9m",
+					"/"
+				],
+				"bombs": [
+					"Mk 84 x1 + Mk 82 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "jas39c-japan",
+		"name": "JAS39C",
+		"country": "Japan",
+		"rank": 8,
+		"br": 13.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"aim-9m",
+					"pod-aim-120",
+					"gbu-64",
+					"/",
+					"gbu-62",
+					"/",
+					"gbu-64",
+					"pod-aim-120",
+					"aim-9m"
+				],
+				"bombs": [
+					"GBU-64 x2 + GBU-62 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "mig-29n",
+		"name": "MiG-29N",
+		"country": "Japan",
+		"rank": 8,
+		"br": 13.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"r73",
+					"zb-500",
+					"500m-62-2x",
+					"droptank",
+					"500m-62-2x",
+					"zb-500",
+					"r77",
+					"/"
+				],
+				"bombs": [
+					"500M-62 x4",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.2,
+				"icons": [
+					"/",
+					"r73",
+					"r77",
+					"500m-62-2x",
+					"droptank",
+					"500m-62-2x",
+					"r77",
+					"r73",
+					"/"
+				],
+				"bombs": [
+					"500M-62 x4"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-a-18d-late",
+		"name": "F/A-18D Late",
+		"country": "Japan",
+		"rank": 8,
+		"br": 14.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 2.8,
+				"icons": [
+					"aim-9m",
+					"mk77-red-dark-2x",
+					"mk77-red-dark-2x",
+					"aim-120c",
+					"mk77-red-dark",
+					"aim-120c",
+					"mk77-red-dark-2x",
+					"mk77-red-dark-2x",
+					"aim-9m"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x3",
+					"Mk 77 x3"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 3.3,
+				"icons": [
+					"aim-9m",
+					"mk77-red-dark-2x",
+					"mk77-red-dark-2x",
+					"aim-120c",
+					"droptank",
+					"aim-120c",
+					"mk77-red-dark-2x",
+					"aim-120c-2x",
+					"aim-9m"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x3"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 4.0,
+				"icons": [
+					"aim-9m",
+					"aim-120c-2x",
+					"aim-120c-2x",
+					"aim-120c",
+					"mk77-red-dark",
+					"aim-120c",
+					"mk77-red-dark-2x",
+					"aim-120c-2x",
+					"aim-9m"
+				],
+				"bombs": [
+					"Mk 77 x3",
+					"Mk 77 x1"
+				]
+			}
+		]
+	},
+	{
+		"id": "f-2a-adtw",
+		"name": "F-2A ADTW",
+		"country": "Japan",
+		"rank": 8,
+		"br": 14.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.8,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"gcs-1-1-3x",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"targeting-pod",
+					"/",
+					"/",
+					"gcs-1-1-3x",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"GBU-64 x1 + GCS-1-1 x6",
+					"GBU-64 x1 + GCS-1-1 x6"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 7.2,
+				"icons": [
+					"aim-9j",
+					"aim-9j",
+					"aam-4",
+					"gbu-64",
+					"gcs-1-1-3x",
+					"targeting-pod",
+					"/",
+					"/",
+					"gcs-1-1-3x",
+					"aam-4",
+					"aam-4",
+					"aim-9j",
+					"aim-9j"
+				],
+				"bombs": [
+					"GBU-64 x1 + GCS-1-1 x6"
+				]
+			}
+		]
+	},
+	{
+		"id": "su-30mkm",
+		"name": "Su-30MKM",
+		"country": "Japan",
+		"rank": 9,
+		"br": 14.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 5,
+				"reward": 2.7,
+				"icons": [
+					"r73-red",
+					"r77",
+					"zb-500-2x",
+					"upab-1500",
+					"zb-500",
+					"zb-500",
+					"/",
+					"zb-500",
+					"zb-500",
+					"upab-1500",
+					"zb-500-2x",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"UPAB-1500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 4,
+				"reward": 2.9,
+				"icons": [
+					"r73-red",
+					"r77",
+					"zb-500-2x",
+					"upab-1500",
+					"zb-500",
+					"r77-2x",
+					"/",
+					"r77-2x",
+					"zb-500",
+					"upab-1500",
+					"zb-500-2x",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"UPAB-1500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"r73-red",
+					"r77",
+					"zb-500-2x",
+					"upab-1500",
+					"r77",
+					"r77-2x",
+					"/",
+					"r77-2x",
+					"r77",
+					"upab-1500",
+					"zb-500-2x",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"UPAB-1500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"r73-red",
+					"r77",
+					"r77",
+					"upab-1500",
+					"r77",
+					"r77-2x",
+					"/",
+					"r77-2x",
+					"r77",
+					"upab-1500",
+					"zb-500-2x",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"UPAB-1500 x2",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 4.1,
+				"icons": [
+					"r73-red",
+					"r77",
+					"grom-2",
+					"grom-2",
+					"grom-2",
+					"r77-2x",
+					"/",
+					"r77-2x",
+					"grom-2",
+					"grom-2",
+					"grom-2",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"Grom-2 x3",
+					"Grom-2 x3"
+				]
+			},
+			{
+				"bases": 1,
+				"reward": 6.2,
+				"icons": [
+					"r73-red",
+					"r77",
+					"r77",
+					"upab-1500",
+					"r77",
+					"r77-2x",
+					"/",
+					"r77-2x",
+					"r77",
+					"upab-1500",
+					"r77",
+					"r77",
+					"r73-red"
+				],
+				"bombs": [
+					"UPAB-1500 x2"
+				]
+			}
+		]
+	}
+]

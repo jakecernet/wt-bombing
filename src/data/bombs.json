@@ -650,7 +650,7 @@
 			"file": "aim-9-yellow.png"
 		},
 		"mk77": {
-			"file": "fc500.png"
+			"file": "fc250.png"
 		},
 		"aim-9g": {
 			"file": "aim-9.png",
@@ -714,7 +714,7 @@
 			"file": "gp-brown-3x.png"
 		},
 		"an-m65a1-teal": {
-			"file": "sc250.png"
+			"file": "sc1000.png"
 		},
 		"an-m66a2": {
 			"file": "sc250.png"
@@ -1241,13 +1241,13 @@
 		},
 		"bol-pod-red": {
 			"file": "bol-red.png",
-            "label": "BOL pod"
+			"label": "BOL pod"
 		},
 		"rp-3": {
 			"file": "rp-3.png"
 		},
 		"rp-3-2x": {
-			"file": "hvar-2x.png"
+			"file": "rp-3-2x.png"
 		},
 		"gbu-39-4x": {
 			"file": "gbu-39-4x.png"
@@ -1317,6 +1317,60 @@
 		"pod-aim-120-2x": {
 			"file": "pod-aim-120-2x.png",
 			"label": "AIM-120 (2) + BOL pod"
-		}
+		},
+		"army-250": {
+			"file": "sc250.png"
+		},
+		"navy-800": {
+			"file": "sc1000.png"
+		},
+		"navy-60": {
+			"file": "sc50.png"
+		},
+		"navy-250-25": {
+			"file": "sc250.png"
+		},
+		"navy-250-25-green": {
+			"file": "sc100.png"
+		},
+		"army-50": {
+			"file": "sc50.png"
+		},
+		"army-50-4x": {
+			"file": "sc50-4x.png"
+		},
+		"army-500": {
+			"file": "sc500.png"
+		},
+		"army-50-3x": {
+			"file": "sc50-3x.png"
+		},
+		"army-100": {
+			"file": "sc100.png"
+		},
+		"o-250-4x": {
+			"file": "an-m64a1-4x.png"
+		},
+		"hvar-2x": {
+			"file": "hvar-2x.png"
+		},
+		"hvar-big": {
+			"file": "hvar-big.png",
+			"label": "HVAR"
+		},
+		"aim-9p": {
+			"file": "aim-9-yellow.png",
+			"label": "AIM-9P"
+		},
+        "aim-9p-red": {
+            "file": "aim-9.png",
+            "label": "AIM-9P"
+        },
+        "mk82-2x":{
+           "file": "sc100-2x.png"
+        },
+        "mk82-4x": {
+            "file": "an-m64a1-4x.png"
+        }
 	}
 }
