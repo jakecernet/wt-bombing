@@ -10,23 +10,11 @@
 			{
 				"bases": 1,
 				"reward": 8.0,
-				"icons": [
-					"/",
-					"/",
-					"army-250",
-					"/",
-					"army-250",
-					"/",
-					"/"
-				],
+				"icons": ["/", "/", "army-250", "/", "army-250", "/", "/"],
 				"maxBr": 2.0,
-				"bombs": [
-					"Army 250 x2"
-				],
+				"bombs": ["Army 250 x2"],
 				"minBr": 2.3,
-				"bombsHigh": [
-					"Army 250 x2"
-				]
+				"bombsHigh": ["Army 250 x2"]
 			}
 		]
 	},
@@ -41,18 +29,8 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"/",
-					"/"
-				],
-				"bombs": [
-					"Navy 800 x1"
-				]
+				"icons": ["/", "/", "/", "navy-800", "/", "/", "/"],
+				"bombs": ["Navy 800 x1"]
 			}
 		]
 	},
@@ -77,13 +55,9 @@
 					"/"
 				],
 				"maxBr": 2.0,
-				"bombs": [
-					"Navy 250-25 x1 + Navy 60 x2"
-				],
+				"bombs": ["Navy 250-25 x1 + Navy 60 x2"],
 				"minBr": 2.3,
-				"bombsHigh": [
-					"Navy 250-25 x1 + Navy 60 x2"
-				]
+				"bombsHigh": ["Navy 250-25 x1 + Navy 60 x2"]
 			}
 		]
 	},
@@ -98,18 +72,8 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"/",
-					"/"
-				],
-				"bombs": [
-					"Navy 800 x1"
-				]
+				"icons": ["/", "/", "/", "navy-800", "/", "/", "/"],
+				"bombs": ["Navy 800 x1"]
 			}
 		]
 	},
@@ -136,16 +100,9 @@
 					"army-50"
 				],
 				"maxBr": 2.0,
-				"bombs": [
-					"Army 50 x4",
-					"Army 50 x4",
-					"Army 50 x1"
-				],
+				"bombs": ["Army 50 x4", "Army 50 x4", "Army 50 x1"],
 				"minBr": 2.3,
-				"bombsHigh": [
-					"Army 50 x5",
-					"Army 50 x4"
-				]
+				"bombsHigh": ["Army 50 x5", "Army 50 x4"]
 			}
 		]
 	},
@@ -200,19 +157,8 @@
 			{
 				"bases": 2,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"navy-800",
-					"/",
-					"/"
-				],
-				"bombs": [
-					"Navy 800 x1",
-					"Navy 800 x1"
-				]
+				"icons": ["/", "/", "navy-800", "/", "navy-800", "/", "/"],
+				"bombs": ["Navy 800 x1", "Navy 800 x1"]
 			}
 		]
 	},
@@ -227,18 +173,8 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"/",
-					"/"
-				],
-				"bombs": [
-					"Navy 800 x1"
-				]
+				"icons": ["/", "/", "/", "navy-800", "/", "/", "/"],
+				"bombs": ["Navy 800 x1"]
 			}
 		]
 	},
@@ -253,20 +189,8 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"/",
-					"/",
-					"/"
-				],
-				"bombs": [
-					"Navy 800 x1"
-				]
+				"icons": ["/", "/", "/", "/", "navy-800", "/", "/", "/", "/"],
+				"bombs": ["Navy 800 x1"]
 			}
 		]
 	},
@@ -281,25 +205,11 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"/",
-					"army-500",
-					"/",
-					"/",
-					"/",
-					"/"
-				],
+				"icons": ["/", "/", "/", "/", "army-500", "/", "/", "/", "/"],
 				"maxBr": 2.0,
-				"bombs": [
-					"Army 500 x1"
-				],
+				"bombs": ["Army 500 x1"],
 				"minBr": 2.3,
-				"bombsHigh": [
-					"Army 500 x1"
-				]
+				"bombsHigh": ["Army 500 x1"]
 			}
 		]
 	},
@@ -326,13 +236,9 @@
 					"/"
 				],
 				"maxBr": 3.3,
-				"bombs": [
-					"Navy 250-25 x3"
-				],
+				"bombs": ["Navy 250-25 x3"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"Navy 250-25 x3"
-				]
+				"bombsHigh": ["Navy 250-25 x3"]
 			}
 		]
 	},
@@ -363,16 +269,9 @@
 					"navy-60"
 				],
 				"maxBr": 3.3,
-				"bombs": [
-					"Navy 60 x5",
-					"Navy 60 x5",
-					"Navy 60 x2"
-				],
+				"bombs": ["Navy 60 x5", "Navy 60 x5", "Navy 60 x2"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"Navy 60 x9",
-					"Navy 60 x3"
-				]
+				"bombsHigh": ["Navy 60 x9", "Navy 60 x3"]
 			}
 		]
 	},
@@ -398,10 +297,7 @@
 					"navy-250-25",
 					"navy-250-25"
 				],
-				"bombs": [
-					"Navy 250-25 x4",
-					"Navy 250-25 x4"
-				]
+				"bombs": ["Navy 250-25 x4", "Navy 250-25 x4"]
 			}
 		]
 	},
@@ -428,16 +324,9 @@
 					"/"
 				],
 				"maxBr": 3.3,
-				"bombs": [
-					"Army 50 x5",
-					"Army 50 x5",
-					"Army 50 x5"
-				],
+				"bombs": ["Army 50 x5", "Army 50 x5", "Army 50 x5"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"Army 50 x9",
-					"Army 50 x6"
-				]
+				"bombsHigh": ["Army 50 x9", "Army 50 x6"]
 			}
 		]
 	},
@@ -464,16 +353,9 @@
 					"/"
 				],
 				"maxBr": 3.3,
-				"bombs": [
-					"Army 50 x5",
-					"Army 50 x5",
-					"Army 50 x5"
-				],
+				"bombs": ["Army 50 x5", "Army 50 x5", "Army 50 x5"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"Army 50 x9",
-					"Army 50 x6"
-				]
+				"bombsHigh": ["Army 50 x9", "Army 50 x6"]
 			}
 		]
 	},
@@ -500,15 +382,9 @@
 					"/"
 				],
 				"maxBr": 3.3,
-				"bombs": [
-					"SC50 x5",
-					"SC50 x5"
-				],
+				"bombs": ["SC50 x5", "SC50 x5"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"SC50 x9",
-					"SB200 x1"
-				]
+				"bombsHigh": ["SC50 x9", "SB200 x1"]
 			}
 		]
 	},
@@ -535,15 +411,9 @@
 					"navy-250-25"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Navy 250-25 x4",
-					"Navy 250-25 x4"
-				],
+				"bombs": ["Navy 250-25 x4", "Navy 250-25 x4"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Navy 250-25 x6",
-					"Navy 250-25 x2"
-				]
+				"bombsHigh": ["Navy 250-25 x6", "Navy 250-25 x2"]
 			}
 		]
 	},
@@ -569,10 +439,7 @@
 					"army-50",
 					"army-50"
 				],
-				"bombs": [
-					"Army 50 x5",
-					"Army 50 x3"
-				]
+				"bombs": ["Army 50 x5", "Army 50 x3"]
 			}
 		]
 	},
@@ -638,9 +505,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"M.C.1000 x2"
-				]
+				"bombs": ["M.C.1000 x2"]
 			}
 		]
 	},
@@ -655,25 +520,11 @@
 			{
 				"bases": 1,
 				"reward": 10,
-				"icons": [
-					"/",
-					"/",
-					"/",
-					"/",
-					"navy-800",
-					"/",
-					"/",
-					"/",
-					"/"
-				],
+				"icons": ["/", "/", "/", "/", "navy-800", "/", "/", "/", "/"],
 				"maxBr": 3.3,
-				"bombs": [
-					"Navy 800 x1"
-				],
+				"bombs": ["Navy 800 x1"],
 				"minBr": 3.7,
-				"bombsHigh": [
-					"Navy 800 x1"
-				]
+				"bombsHigh": ["Navy 800 x1"]
 			}
 		]
 	},
@@ -702,14 +553,9 @@
 					"navy-60"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Navy 60 x9",
-					"Navy 60 x1"
-				],
+				"bombs": ["Navy 60 x9", "Navy 60 x1"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Navy 60 x10"
-				]
+				"bombsHigh": ["Navy 60 x10"]
 			}
 		]
 	},
@@ -737,10 +583,7 @@
 					"army-100",
 					"army-100"
 				],
-				"bombs": [
-					"Army 100 x6",
-					"Army 100 x4"
-				]
+				"bombs": ["Army 100 x6", "Army 100 x4"]
 			}
 		]
 	},
@@ -768,10 +611,7 @@
 					"army-100",
 					"army-100"
 				],
-				"bombs": [
-					"Army 100 x6",
-					"Army 100 x4"
-				]
+				"bombs": ["Army 100 x6", "Army 100 x4"]
 			}
 		]
 	},
@@ -802,16 +642,9 @@
 					"navy-250-25"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Navy 250-25 x4",
-					"Navy 250-25 x4",
-					"Navy 250-25 x4"
-				],
+				"bombs": ["Navy 250-25 x4", "Navy 250-25 x4", "Navy 250-25 x4"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Navy 250-25 x6",
-					"Navy 250-25 x6"
-				]
+				"bombsHigh": ["Navy 250-25 x6", "Navy 250-25 x6"]
 			}
 		]
 	},
@@ -838,15 +671,9 @@
 					"/"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Army 50 x9",
-					"Army 50 x6"
-				],
+				"bombs": ["Army 50 x9", "Army 50 x6"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Army 50 x13",
-					"Army 50 x2"
-				]
+				"bombsHigh": ["Army 50 x13", "Army 50 x2"]
 			}
 		]
 	},
@@ -873,15 +700,9 @@
 					"/"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Army 50 x9",
-					"Army 50 x6"
-				],
+				"bombs": ["Army 50 x9", "Army 50 x6"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Army 50 x13",
-					"Army 50 x2"
-				]
+				"bombsHigh": ["Army 50 x13", "Army 50 x2"]
 			}
 		]
 	},
@@ -907,10 +728,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"AN-M66A2 x1",
-					"AN-M65A1 x2"
-				]
+				"bombs": ["AN-M66A2 x1", "AN-M65A1 x2"]
 			},
 			{
 				"bases": 1,
@@ -926,9 +744,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"AN-M66A2 x1"
-				]
+				"bombs": ["AN-M66A2 x1"]
 			}
 		]
 	},
@@ -957,14 +773,9 @@
 					"navy-60"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"Navy 60 x9",
-					"Navy 60 x1"
-				],
+				"bombs": ["Navy 60 x9", "Navy 60 x1"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"Navy 60 x10"
-				]
+				"bombsHigh": ["Navy 60 x10"]
 			}
 		]
 	},
@@ -991,14 +802,9 @@
 					"hvar-2x"
 				],
 				"maxBr": 4.7,
-				"bombs": [
-					"O-250 x4 + HVAR x2",
-					"HVAR x8"
-				],
+				"bombs": ["O-250 x4 + HVAR x2", "HVAR x8"],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"O-250 x4 + HVAR x10"
-				]
+				"bombsHigh": ["O-250 x4 + HVAR x10"]
 			}
 		]
 	},
@@ -1024,9 +830,7 @@
 					"navy-250-25",
 					"navy-250-25"
 				],
-				"bombs": [
-					"Navy 250-25 x8"
-				]
+				"bombs": ["Navy 250-25 x8"]
 			}
 		]
 	},
@@ -1064,11 +868,7 @@
 					"AN-M64A1 x3"
 				],
 				"minBr": 5.0,
-				"bombsHigh": [
-					"AN-M65A1 x5",
-					"AN-M65A1 x5",
-					"AN-M64A1 x2"
-				]
+				"bombsHigh": ["AN-M65A1 x5", "AN-M65A1 x5", "AN-M64A1 x2"]
 			}
 		]
 	},
@@ -1095,14 +895,9 @@
 					"hvar-6x"
 				],
 				"maxBr": 7.7,
-				"bombs": [
-					"AN-M65A1 x2 + HVAR x22",
-					"HVAR x2"
-				],
+				"bombs": ["AN-M65A1 x2 + HVAR x22", "HVAR x2"],
 				"minBr": 8.0,
-				"bombsHigh": [
-					"AN-M65A1 x2 + HVAR x24"
-				]
+				"bombsHigh": ["AN-M65A1 x2 + HVAR x24"]
 			}
 		]
 	},
@@ -1128,9 +923,7 @@
 					"aim-9p-red",
 					"/"
 				],
-				"bombs": [
-					"Mk 82 x10"
-				]
+				"bombs": ["Mk 82 x10"]
 			}
 		]
 	},
@@ -1156,10 +949,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"M116A2 x2",
-					"M116A2 x2"
-				]
+				"bombs": ["M116A2 x2", "M116A2 x2"]
 			},
 			{
 				"bases": 1,
@@ -1175,9 +965,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"M116A2 x2"
-				]
+				"bombs": ["M116A2 x2"]
 			}
 		]
 	},
@@ -1203,10 +991,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"M116A2 x2",
-					"M116A2 x2"
-				]
+				"bombs": ["M116A2 x2", "M116A2 x2"]
 			},
 			{
 				"bases": 1,
@@ -1222,9 +1007,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"M116A2 x2"
-				]
+				"bombs": ["M116A2 x2"]
 			}
 		]
 	},
@@ -1250,11 +1033,7 @@
 					"mk77-red-dark",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x3",
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x3", "Mk 77 x3"]
 			},
 			{
 				"bases": 2,
@@ -1270,10 +1049,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x3"]
 			},
 			{
 				"bases": 1,
@@ -1289,9 +1065,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3"]
 			}
 		]
 	},
@@ -1317,9 +1091,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x2 + Mk 81 x1"
-				]
+				"bombs": ["Mk 77 x2 + Mk 81 x1"]
 			}
 		]
 	},
@@ -1347,10 +1119,7 @@
 					"m117-3x",
 					"mk82-6x"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2 + M117 x6"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2 + M117 x6"]
 			},
 			{
 				"bases": 1,
@@ -1368,10 +1137,7 @@
 					"gcs-1-1-3x",
 					"gcs-1-1-3x"
 				],
-				"bombs": [
-					"GCS-1-1 x10",
-					"GCS-1-1 x2"
-				]
+				"bombs": ["GCS-1-1 x10", "GCS-1-1 x2"]
 			}
 		]
 	},
@@ -1397,10 +1163,7 @@
 					"mk77-red-dark",
 					"mk77-red-dark"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x3"]
 			},
 			{
 				"bases": 1,
@@ -1416,9 +1179,7 @@
 					"mk77-red-dark",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3"]
 			}
 		]
 	},
@@ -1444,9 +1205,7 @@
 					"/",
 					"/"
 				],
-				"bombs": [
-					"Mk 77 x2 + Mk 81 x1"
-				]
+				"bombs": ["Mk 77 x2 + Mk 81 x1"]
 			}
 		]
 	},
@@ -1472,10 +1231,7 @@
 					"aim-9e",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2",
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
 			},
 			{
 				"bases": 1,
@@ -1491,9 +1247,7 @@
 					"aim-9e",
 					"/"
 				],
-				"bombs": [
-					"Mk 84 x1 + Mk 83 x2 + M117 x1"
-				]
+				"bombs": ["Mk 84 x1 + Mk 83 x2 + M117 x1"]
 			}
 		]
 	},
@@ -1519,10 +1273,7 @@
 					"python-3",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2",
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
 			},
 			{
 				"bases": 1,
@@ -1538,9 +1289,7 @@
 					"python-3",
 					"/"
 				],
-				"bombs": [
-					"Mk 84 x1 + Mk 83 x2 + Mk 82 x2"
-				]
+				"bombs": ["Mk 84 x1 + Mk 83 x2 + Mk 82 x2"]
 			}
 		]
 	},
@@ -1567,10 +1316,7 @@
 					"aim-9l",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2",
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
 			},
 			{
 				"bases": 1,
@@ -1586,9 +1332,7 @@
 					"aim-9l",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2"]
 			}
 		]
 	},
@@ -1614,9 +1358,7 @@
 					"aim-9l",
 					"/"
 				],
-				"bombs": [
-					"Mk 83 x5"
-				]
+				"bombs": ["Mk 83 x5"]
 			}
 		]
 	},
@@ -1634,20 +1376,17 @@
 				"icons": [
 					"mk82-6x",
 					"m117-3x",
-					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-9j-red-2x",
+					"aim-7e",
+					"aim-7e",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9l-2x",
+					"aim-7e",
+					"aim-7e",
+					"aim-9j-red-2x",
 					"m117-3x",
 					"mk82-6x"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2 + M117 x6"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2 + M117 x6"]
 			},
 			{
 				"bases": 1,
@@ -1655,20 +1394,17 @@
 				"icons": [
 					"mk82-6x",
 					"/",
-					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-9j-red-2x",
+					"aim-7e",
+					"aim-7e",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9l-2x",
+					"aim-7e",
+					"aim-7e",
+					"aim-9j-red-2x",
 					"/",
 					"mk82-6x"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2"]
 			}
 		]
 	},
@@ -1687,19 +1423,16 @@
 					"mk82-6x",
 					"m117-3x",
 					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-7m",
+					"aim-7m",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
+					"aim-7m",
+					"aim-7m",
 					"aim-9l-2x",
 					"m117-3x",
 					"mk82-6x"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2 + M117 x6"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2 + M117 x6"]
 			},
 			{
 				"bases": 1,
@@ -1708,19 +1441,16 @@
 					"mk82-6x",
 					"/",
 					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-7m",
+					"aim-7m",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
+					"aim-7m",
+					"aim-7m",
 					"aim-9l-2x",
 					"/",
 					"mk82-6x"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2"]
 			}
 		]
 	},
@@ -1729,24 +1459,24 @@
 		"name": "F-15J",
 		"country": "Japan",
 		"rank": 8,
-		"br": 13.0,
+		"br": 12.7,
 		"premium": false,
 		"variants": [
 			{
 				"bases": 4,
 				"reward": 2.8,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"blu-27-3x",
-					"aim-9j",
-					"aim-7f",
-					"aim-7f",
+					"aam-3",
+					"aim-7m",
+					"aim-7m",
 					"blu-27-3x",
-					"aim-7f",
-					"aim-7f",
-					"aim-9j",
+					"aim-7m",
+					"aim-7m",
+					"aam-3",
 					"blu-27-3x",
-					"aim-9j"
+					"aam-3"
 				],
 				"bombs": [
 					"BLU-27 x2",
@@ -1760,44 +1490,37 @@
 				"bases": 3,
 				"reward": 3.3,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"blu-27-3x",
-					"aim-9j",
-					"aim-7f",
-					"aim-7f",
+					"aam-3",
+					"aim-7m",
+					"aim-7m",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9j",
+					"aim-7m",
+					"aim-7m",
+					"aam-3",
 					"blu-27-3x",
-					"aim-9j"
+					"aam-3"
 				],
-				"bombs": [
-					"BLU-27 x2",
-					"BLU-27 x2",
-					"BLU-27 x2"
-				]
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
 			},
 			{
 				"bases": 1,
 				"reward": 5.6,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"mk82-6x",
-					"aim-9j",
-					"aim-7f",
-					"aim-7f",
+					"aam-3",
+					"aim-7m",
+					"aim-7m",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9j",
+					"aim-7m",
+					"aim-7m",
+					"aam-3",
 					"mk82-6x",
-					"aim-9j"
+					"aam-3"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2"]
 			}
 		]
 	},
@@ -1813,17 +1536,17 @@
 				"bases": 4,
 				"reward": 2.8,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"blu-27-3x",
-					"aim-7m",
+					"aim-120a-white",
 					"aam-4",
 					"aam-4",
 					"blu-27-3x",
 					"aam-4",
 					"aam-4",
-					"aim-7m",
+					"aim-120a-white",
 					"blu-27-3x",
-					"aim-9j"
+					"aam-3"
 				],
 				"bombs": [
 					"BLU-27 x2",
@@ -1837,44 +1560,37 @@
 				"bases": 3,
 				"reward": 3.3,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"blu-27-3x",
-					"aim-7m",
+					"aim-120a-white",
 					"aam-4",
 					"aam-4",
 					"droptank",
 					"aam-4",
 					"aam-4",
-					"aim-7m",
+					"aim-120a-white",
 					"blu-27-3x",
-					"aim-9j"
+					"aam-3"
 				],
-				"bombs": [
-					"BLU-27 x2",
-					"BLU-27 x2",
-					"BLU-27 x2"
-				]
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
 			},
 			{
 				"bases": 1,
 				"reward": 5.6,
 				"icons": [
-					"aim-9j",
+					"aam-3",
 					"mk82-6x",
-					"aim-7m",
+					"aim-120a-white",
 					"aam-4",
 					"aam-4",
 					"droptank",
 					"aam-4",
 					"aam-4",
-					"aim-7m",
+					"aim-120a-white",
 					"mk82-6x",
-					"aim-9j"
+					"aam-3"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2"]
 			}
 		]
 	},
@@ -1890,39 +1606,33 @@
 				"bases": 2,
 				"reward": 4.0,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
-					"mk84",
+					"aim-9l",
+					"aim-9l",
+					"mk84-light",
 					"mk82-6x",
 					"droptank",
 					"mk82-6x",
-					"mk84",
-					"aim-9j",
-					"aim-9j"
+					"mk84-light",
+					"aim-9l",
+					"aim-9l"
 				],
-				"bombs": [
-					"Mk 84 x1 + Mk 82 x6",
-					"Mk 84 x1 + Mk 82 x6"
-				]
+				"bombs": ["Mk 84 x1 + Mk 82 x6", "Mk 84 x1 + Mk 82 x6"]
 			},
 			{
 				"bases": 1,
 				"reward": 5.6,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
+					"aim-9l",
+					"aim-9l",
 					"aim-7f",
 					"mk82-6x",
 					"droptank",
 					"mk82-6x",
 					"aim-7f",
-					"aim-9j",
-					"aim-9j"
+					"aim-9l",
+					"aim-9l"
 				],
-				"bombs": [
-					"Mk 82 x10",
-					"Mk 82 x2"
-				]
+				"bombs": ["Mk 82 x10", "Mk 82 x2"]
 			}
 		]
 	},
@@ -1938,8 +1648,8 @@
 				"bases": 2,
 				"reward": 4.0,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
+					"aam-3",
+					"aam-3",
 					"gcs-1-1-3x",
 					"gbu-64",
 					"gcs-1-1-3x",
@@ -1949,20 +1659,17 @@
 					"gcs-1-1-3x",
 					"gbu-64",
 					"gcs-1-1-3x",
-					"aim-9j",
-					"aim-9j"
+					"aam-3",
+					"aam-3"
 				],
-				"bombs": [
-					"GBU-64 x1 + GCS-1-1 x6",
-					"GBU-64 x1 + GCS-1-1 x6"
-				]
+				"bombs": ["GBU-64 x1 + GCS-1-1 x6", "GBU-64 x1 + GCS-1-1 x6"]
 			},
 			{
 				"bases": 1,
 				"reward": 6.1,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
+					"aam-3",
+					"aam-3",
 					"aam-4",
 					"gbu-64",
 					"gcs-1-1-3x",
@@ -1972,12 +1679,10 @@
 					"gcs-1-1-3x",
 					"aam-4",
 					"aam-4",
-					"aim-9j",
-					"aim-9j"
+					"aam-3",
+					"aam-3"
 				],
-				"bombs": [
-					"GBU-64 x1 + GCS-1-1 x6"
-				]
+				"bombs": ["GBU-64 x1 + GCS-1-1 x6"]
 			}
 		]
 	},
@@ -1994,19 +1699,16 @@
 				"reward": 4.0,
 				"icons": [
 					"/",
-					"aim-9m",
+					"python-3",
 					"blu-1",
 					"blu-1",
 					"droptank",
 					"blu-1",
 					"blu-1",
-					"aim-9m",
+					"python-3",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2",
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
 			},
 			{
 				"bases": 1,
@@ -2022,9 +1724,7 @@
 					"aim-9m",
 					"/"
 				],
-				"bombs": [
-					"BLU-1 x2"
-				]
+				"bombs": ["BLU-1 x2"]
 			}
 		]
 	},
@@ -2040,21 +1740,19 @@
 				"bases": 1,
 				"reward": 6.1,
 				"icons": [
-					"aim-9m",
-					"aim-7f",
+					"python-3",
+					"aim-120a-red",
 					"mk82-3x",
 					"mk82-3x",
 					"/",
 					"droptank",
-					"mk84",
-					"aim-7f",
-					"aim-7f",
-					"aim-9m",
+					"mk84-light",
+					"aim-120a-red",
+					"aim-120a-red",
+					"python-3",
 					"/"
 				],
-				"bombs": [
-					"Mk 84 x1 + Mk 82 x6"
-				]
+				"bombs": ["Mk 84 x1 + Mk 82 x6"]
 			}
 		]
 	},
@@ -2080,9 +1778,7 @@
 					"pod-aim-120",
 					"aim-9m"
 				],
-				"bombs": [
-					"GBU-64 x2 + GBU-62 x1"
-				]
+				"bombs": ["GBU-64 x2 + GBU-62 x1"]
 			}
 		]
 	},
@@ -2108,10 +1804,7 @@
 					"r77",
 					"/"
 				],
-				"bombs": [
-					"500M-62 x4",
-					"ZB-500 x2"
-				]
+				"bombs": ["500M-62 x4", "ZB-500 x2"]
 			},
 			{
 				"bases": 1,
@@ -2127,9 +1820,7 @@
 					"r73",
 					"/"
 				],
-				"bombs": [
-					"500M-62 x4"
-				]
+				"bombs": ["500M-62 x4"]
 			}
 		]
 	},
@@ -2155,11 +1846,7 @@
 					"mk77-red-dark-2x",
 					"aim-9m"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x3",
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x3", "Mk 77 x3"]
 			},
 			{
 				"bases": 2,
@@ -2175,10 +1862,7 @@
 					"aim-120c-2x",
 					"aim-9m"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x3"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x3"]
 			},
 			{
 				"bases": 1,
@@ -2194,10 +1878,7 @@
 					"aim-120c-2x",
 					"aim-9m"
 				],
-				"bombs": [
-					"Mk 77 x3",
-					"Mk 77 x1"
-				]
+				"bombs": ["Mk 77 x3", "Mk 77 x1"]
 			}
 		]
 	},
@@ -2213,8 +1894,8 @@
 				"bases": 2,
 				"reward": 4.8,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
+					"aam-3",
+					"aam-3",
 					"gcs-1-1-3x",
 					"gbu-64",
 					"gcs-1-1-3x",
@@ -2224,20 +1905,17 @@
 					"gcs-1-1-3x",
 					"gbu-64",
 					"gcs-1-1-3x",
-					"aim-9j",
-					"aim-9j"
+					"aam-3",
+					"aam-3"
 				],
-				"bombs": [
-					"GBU-64 x1 + GCS-1-1 x6",
-					"GBU-64 x1 + GCS-1-1 x6"
-				]
+				"bombs": ["GBU-64 x1 + GCS-1-1 x6", "GBU-64 x1 + GCS-1-1 x6"]
 			},
 			{
 				"bases": 1,
 				"reward": 7.2,
 				"icons": [
-					"aim-9j",
-					"aim-9j",
+					"aam-3",
+					"aam-3",
 					"aam-4",
 					"gbu-64",
 					"gcs-1-1-3x",
@@ -2247,12 +1925,10 @@
 					"gcs-1-1-3x",
 					"aam-4",
 					"aam-4",
-					"aim-9j",
-					"aim-9j"
+					"aam-3",
+					"aam-3"
 				],
-				"bombs": [
-					"GBU-64 x1 + GCS-1-1 x6"
-				]
+				"bombs": ["GBU-64 x1 + GCS-1-1 x6"]
 			}
 		]
 	},
@@ -2308,12 +1984,7 @@
 					"r77",
 					"r73-red"
 				],
-				"bombs": [
-					"UPAB-1500 x2",
-					"ZB-500 x2",
-					"ZB-500 x2",
-					"ZB-500 x2"
-				]
+				"bombs": ["UPAB-1500 x2", "ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
 			},
 			{
 				"bases": 3,
@@ -2333,11 +2004,7 @@
 					"r77",
 					"r73-red"
 				],
-				"bombs": [
-					"UPAB-1500 x2",
-					"ZB-500 x2",
-					"ZB-500 x2"
-				]
+				"bombs": ["UPAB-1500 x2", "ZB-500 x2", "ZB-500 x2"]
 			},
 			{
 				"bases": 2,
@@ -2357,10 +2024,7 @@
 					"r77",
 					"r73-red"
 				],
-				"bombs": [
-					"UPAB-1500 x2",
-					"ZB-500 x2"
-				]
+				"bombs": ["UPAB-1500 x2", "ZB-500 x2"]
 			},
 			{
 				"bases": 2,
@@ -2380,10 +2044,7 @@
 					"r77",
 					"r73-red"
 				],
-				"bombs": [
-					"Grom-2 x3",
-					"Grom-2 x3"
-				]
+				"bombs": ["Grom-2 x3", "Grom-2 x3"]
 			},
 			{
 				"bases": 1,
@@ -2403,9 +2064,7 @@
 					"r77",
 					"r73-red"
 				],
-				"bombs": [
-					"UPAB-1500 x2"
-				]
+				"bombs": ["UPAB-1500 x2"]
 			}
 		]
 	}

@@ -1382,6 +1382,28 @@
 		"python-3": {
 			"file": "aim-9m.png",
 			"label": "Python 3"
+		},
+		"aam-3": {
+			"file": "aim-9-yellow.png",
+			"label": "AAM-3"
+		},
+		"aim-120a-white": {
+			"file": "aim-7.png",
+			"label": "AIM-120A"
+		},
+		"aam-4": {
+			"file": "aim-120a.png",
+			"label": "AAM-4"
+		},
+		"derby": {
+			"file": "aim-7p.png"
+		},
+		"aim-120a-red": {
+			"file": "aim-120a-red.png",
+			"label": "AIM-120A"
+		},
+		"mk82-3x": {
+			"file": "gp-500-3x.png"
 		}
 	}
 }
