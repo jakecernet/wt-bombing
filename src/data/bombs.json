@@ -1362,15 +1362,26 @@
 			"file": "aim-9-yellow.png",
 			"label": "AIM-9P"
 		},
-        "aim-9p-red": {
-            "file": "aim-9.png",
-            "label": "AIM-9P"
-        },
-        "mk82-2x":{
-           "file": "sc100-2x.png"
-        },
-        "mk82-4x": {
-            "file": "an-m64a1-4x.png"
-        }
+		"aim-9p-red": {
+			"file": "aim-9.png",
+			"label": "AIM-9P"
+		},
+		"mk82-2x": {
+			"file": "sc100-2x.png"
+		},
+		"mk82-4x": {
+			"file": "an-m64a1-4x.png"
+		},
+		"aim-9j-2x": {
+			"file": "aim-9j-2x.png",
+			"label": "AIM-9J (2 pack)"
+		},
+		"gcs-1-1-3x": {
+			"file": "gcs-1-1-3x.png"
+		},
+		"python-3": {
+			"file": "aim-9m.png",
+			"label": "Python 3"
+		}
 	}
 }

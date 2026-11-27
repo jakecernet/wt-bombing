@@ -1337,13 +1337,13 @@
 				"icons": [
 					"mk82-6x",
 					"m117-3x",
-					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-9j-red-2x",
+					"aim-7e",
+					"aim-7e",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9l-2x",
+					"aim-7e",
+					"aim-7e",
+					"aim-9j-red-2x",
 					"m117-3x",
 					"mk82-6x"
 				],
@@ -1358,13 +1358,13 @@
 				"icons": [
 					"gcs-1-1-3x",
 					"gcs-1-1-3x",
-					"aim-9l-2x",
-					"aim-7f",
-					"aim-7f",
+					"aim-9j-red-2x",
+					"aim-7e",
+					"aim-7e",
 					"droptank",
-					"aim-7f",
-					"aim-7f",
-					"aim-9l-2x",
+					"aim-7e",
+					"aim-7e",
+					"aim-9j-red-2x",
 					"gcs-1-1-3x",
 					"gcs-1-1-3x"
 				],
@@ -1380,22 +1380,22 @@
 		"name": "A-7E",
 		"country": "Japan",
 		"rank": 7,
-		"br": 10.7,
+		"br": 10.3,
 		"premium": false,
 		"variants": [
 			{
 				"bases": 2,
 				"reward": 4.1,
 				"icons": [
-					"mk77-red",
-					"mk77-red",
-					"mk77-red",
+					"mk77-red-dark",
+					"mk77-red-dark",
+					"mk77-red-dark",
 					"aim-9l",
 					"/",
 					"aim-9l",
-					"mk77-red",
-					"mk77-red",
-					"mk77-red"
+					"mk77-red-dark",
+					"mk77-red-dark",
+					"mk77-red-dark"
 				],
 				"bombs": [
 					"Mk 77 x3",
@@ -1407,13 +1407,13 @@
 				"reward": 7.6,
 				"icons": [
 					"/",
-					"mk77-red",
-					"pod-green",
-					"aim-9l",
+					"mk77-red-dark",
+					"gunpod-30",
+					"aim-9g",
 					"/",
-					"aim-9l",
-					"mk77-red",
-					"mk77-red",
+					"aim-9g",
+					"mk77-red-dark",
+					"mk77-red-dark",
 					"/"
 				],
 				"bombs": [
@@ -1437,9 +1437,9 @@
 					"/",
 					"/",
 					"aim-9l-2x",
-					"mk77-green",
+					"mk77",
 					"mk81",
-					"mk77-green",
+					"mk77",
 					"aim-9l-2x",
 					"/",
 					"/"
@@ -1463,13 +1463,13 @@
 				"reward": 4.0,
 				"icons": [
 					"/",
-					"aim-9l",
+					"aim-9e",
 					"blu-1",
 					"blu-1",
 					"droptank",
 					"blu-1",
 					"blu-1",
-					"aim-9l",
+					"aim-9e",
 					"/"
 				],
 				"bombs": [
@@ -1482,13 +1482,13 @@
 				"reward": 6.4,
 				"icons": [
 					"/",
-					"aim-9l",
+					"aim-9e",
 					"/",
 					"mk83",
-					"mk84",
+					"mk84-light",
 					"mk83",
 					"m117",
-					"aim-9l",
+					"aim-9e",
 					"/"
 				],
 				"bombs": [
@@ -1510,13 +1510,13 @@
 				"reward": 4.0,
 				"icons": [
 					"/",
-					"aim-9m",
+					"python-3",
 					"blu-1",
 					"blu-1",
 					"droptank",
 					"blu-1",
 					"blu-1",
-					"aim-9m",
+					"python-3",
 					"/"
 				],
 				"bombs": [
@@ -1529,13 +1529,13 @@
 				"reward": 6.2,
 				"icons": [
 					"/",
-					"aim-9m",
+					"python-3",
 					"mk82",
 					"mk83",
-					"mk84",
+					"mk84-light",
 					"mk83",
 					"mk82",
-					"aim-9m",
+					"python-3",
 					"/"
 				],
 				"bombs": [
@@ -1559,7 +1559,7 @@
 				"icons": [
 					"/",
 					"aim-9l",
-					"aim-9m",
+					"python-3",
 					"blu-1",
 					"blu-1",
 					"blu-1",
@@ -1578,11 +1578,11 @@
 				"icons": [
 					"/",
 					"aim-9l",
-					"aim-9m",
+					"python-3",
 					"blu-1",
-					"pod-green",
+					"gunpod-30",
 					"blu-1",
-					"aim-9m",
+					"python-3",
 					"aim-9l",
 					"/"
 				],
