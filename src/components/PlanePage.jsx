@@ -3,7 +3,8 @@ import { ArrowLeft, Target, Lightbulb, Weight } from "lucide-react";
 import { rowKg, rowAt, bombLabel, bombMass, iconLabel } from "../data/planes";
 import { ROMAN, fmtBr, fmtKg, nameClass } from "../format";
 import BombIcon from "./BombIcon";
-import { TileIcon, planeIconSrc } from "./PlaneCard";
+import { planeIconSrc } from "../planeIcon";
+import { TileIcon } from "./PlaneCard";
 
 // Hardpoint diagram: every slot of the plane, left wing -> centre -> right wing, big enough to read.
 function Hardpoints({ tiles }) {

@@ -8,19 +8,9 @@ import {
 } from "lucide-react";
 import { rowKg, rowAt, bombLabel, iconFile, iconLabel } from "../data/planes";
 import { ROMAN, fmtBr, fmtKg, nameClass } from "../format";
+import { planeIconSrc } from "../planeIcon";
 
 const base = import.meta.env.BASE_URL;
-
-// Plane icons live in public/icons/planes/<nation folder>/<plane id>.png
-const NATION_DIR = {
-	USA: "usa",
-	Germany: "ger",
-	USSR: "ussr",
-	UK: "uk",
-	Japan: "japan",
-};
-export const planeIconSrc = (plane) =>
-	`${base}icons/planes/${NATION_DIR[plane.country] ?? plane.country.toLowerCase().slice(0, 3)}/${plane.id}.png`;
 
 // One sheet row = one line of icon tiles, one tile per base column. Names live in the legend below.
 // Tiles past the variant's max bases are leftovers that can't fully destroy a base (dashed).

@@ -12,7 +12,7 @@ import { useState, useEffect } from "react";
 import PlaneCard from "./components/PlaneCard";
 import BombCard from "./components/BombCard";
 import PlanePage from "./components/PlanePage";
-import { planeIconSrc } from "./components/PlaneCard";
+import { planeIconSrc } from "./planeIcon";
 import { ROMAN, norm } from "./format";
 import {
 	PLANES,
