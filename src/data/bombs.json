@@ -399,6 +399,61 @@
 			"label": "GBU-12",
 			"mass": null,
 			"icon": "gbu-12"
+		},
+		"100No1": {
+			"label": "100 No.1",
+			"mass": 100,
+			"icon": "100-no1"
+		},
+		"2502": {
+			"label": "250-2",
+			"mass": 250,
+			"icon": "250-2"
+		},
+		"5002": {
+			"label": "500-2",
+			"mass": 500,
+			"icon": "500-2"
+		},
+		"15002": {
+			"label": "1500-2",
+			"mass": 1500,
+			"icon": "1500-2"
+		},
+		"250INC": {
+			"label": "250-INC",
+			"mass": 250,
+			"icon": "250-inc"
+		},
+		"2504": {
+			"label": "250-4",
+			"mass": 250,
+			"icon": "250-4"
+		},
+		"5004": {
+			"label": "500-4",
+			"mass": 500,
+			"icon": "500-4"
+		},
+		"1301": {
+			"label": "130-1",
+			"mass": null,
+			"icon": "130-1-pod"
+		},
+		"1302": {
+			"label": "130-2",
+			"mass": null,
+			"icon": "130-2-pod"
+		},
+		"GB1000": {
+			"label": "GB1000",
+			"mass": 1000,
+			"icon": "gb1000"
+		},
+		"GB3": {
+			"label": "GB3",
+			"mass": null,
+			"icon": "gb3"
 		}
 	},
 	"icons": {
@@ -1302,6 +1357,10 @@
 			"file": "aim-9-2x.png",
 			"label": "AIM-9G (2)"
 		},
+		"r-550-1": {
+			"file": "aim-9-yellow.png",
+			"label": "R550 Magic 1"
+		},
 		"r-550-2": {
 			"file": "aim-9-yellow.png",
 			"label": "R550 Magic 2"
@@ -1404,6 +1463,109 @@
 		},
 		"mk82-3x": {
 			"file": "gp-500-3x.png"
+		},
+		"250-inc": {
+			"file": "fc250.png"
+		},
+		"250-inc-2x": {
+			"file": "fc250-2x.png"
+		},
+		"250-inc-4x": {
+			"file": "fc250-4x.png"
+		},
+		"1500-2": {
+			"file": "sc500.png"
+		},
+		"500-2": {
+			"file": "sc250.png"
+		},
+		"250-2": {
+			"file": "sc100.png"
+		},
+		"250-2-4x": {
+			"file": "an-m64a1-4x.png"
+		},
+		"1500-2-teal": {
+			"file": "sc1000.png",
+			"label": "1500-2"
+		},
+		"250-4": {
+			"file": "sc100.png"
+		},
+		"130-2-pod": {
+			"file": "130-2-pod.png",
+			"label": "130-2 rocket pod"
+		},
+		"130-1-pod": {
+			"file": "130-2-pod.png",
+			"label": "130-1 rocket pod"
+		},
+		"pl-5b": {
+			"file": "aim-9.png",
+			"label": "PL-5B"
+		},
+		"pl-5b-white": {
+			"file": "r60-white.png",
+			"label": "PL-5B"
+		},
+		"250-4-6x": {
+			"file": "250-4-6x.png"
+		},
+		"500-4": {
+			"file": "500-4.png"
+		},
+		"500-4-2x": {
+			"file": "500-4-2x.png"
+		},
+		"pl-5eii": {
+			"file": "aim-9-yellow.png",
+			"label": "PL-5EII"
+		},
+		"pl-5eii-red": {
+			"file": "aim-9.png",
+			"label": "PL-5EII"
+		},
+		"pl-5eii-2x": {
+			"file": "aim-9j-2x.png"
+		},
+		"pl-8b": {
+			"file": "aim-9m.png"
+		},
+		"pl-8b-yellow": {
+			"file": "aim-9-yellow.png",
+			"label": "PL-8B"
+		},
+		"pl-8b-red": {
+			"file": "aim-9.png",
+			"label": "PL-8B"
+		},
+		"pl-12": {
+			"file": "aim-120a.png"
+		},
+		"pl-12-2x": {
+			"file": "aim-120b-2x.png"
+		},
+		"sd-10a": {
+			"file": "aim-120a-red.png",
+			"label": "SD-10(A)"
+		},
+		"pl-12a": {
+			"file": "aim-120c.png"
+		},
+		"pl-12a-2x": {
+			"file": "aim-120c-2x.png"
+		},
+		"gb3": {
+			"file": "gb3.png"
+		},
+		"gb3-3x": {
+			"file": "gbu-38-3x.png"
+		},
+		"gb1000": {
+			"file": "gb1000.png"
+		},
+		"gb-3": {
+			"file": "gb-3.png"
 		}
 	}
 }

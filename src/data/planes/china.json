@@ -1,0 +1,1997 @@
+[
+	{
+		"id": "hs-123-a-1-china",
+		"name": "Hs 123 A-1",
+		"country": "China",
+		"rank": 1,
+		"br": 1.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"sc50",
+					"sc50",
+					"/",
+					"sc50",
+					"sc50",
+					"/",
+					"/"
+				],
+				"bombs": ["SC50 x4"]
+			}
+		]
+	},
+	{
+		"id": "martin-139-wc",
+		"name": "Martin 139 WC",
+		"country": "China",
+		"rank": 1,
+		"br": 1.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 10,
+				"icons": [
+					"/",
+					"100-no1",
+					"100-no1",
+					"100-no1",
+					"/",
+					"100-no1",
+					"100-no1",
+					"100-no1",
+					"/"
+				],
+				"maxBr": 2.0,
+				"bombs": ["100 No.1 x3", "100 No.1 x3"],
+				"minBr": 2.3,
+				"bombsHigh": ["100 No.1 x4", "100 No.1 x2"]
+			}
+		]
+	},
+	{
+		"id": "hawk-iii",
+		"name": "Hawk III",
+		"country": "China",
+		"rank": 1,
+		"br": 1.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"an-m30a1",
+					"an-m30a1",
+					"an-m64a1",
+					"an-m30a1",
+					"an-m30a1",
+					"/",
+					"/"
+				],
+				"bombs": ["AN-M30A1 x4", "AN-M64A1 x1"]
+			}
+		]
+	},
+	{
+		"id": "a-29-china",
+		"name": "A-29",
+		"country": "China",
+		"rank": 2,
+		"br": 2.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 10,
+				"icons": [
+					"an-m30a1",
+					"an-m30a1",
+					"an-m57",
+					"an-m57",
+					"an-m30a1",
+					"/",
+					"an-m30a1",
+					"an-m57",
+					"an-m57",
+					"an-m30a1",
+					"an-m30a1"
+				],
+				"maxBr": 2.0,
+				"bombs": [
+					"AN-M57 x2 + AN-M30A1 x1",
+					"AN-M57 x2 + AN-M30A1 x1",
+					"AN-M30A1 x4"
+				],
+				"minBr": 2.3,
+				"bombsHigh": [
+					"AN-M57 x2 + AN-M30A1 x2",
+					"AN-M57 x2 + AN-M30A1 x2",
+					"AN-M30A1 x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "db-3a-china",
+		"name": "DB-3A",
+		"country": "China",
+		"rank": 2,
+		"br": 2.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 8.7,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"500sv",
+					"fab-1000",
+					"500sv",
+					"/",
+					"/",
+					"/"
+				],
+				"maxBr": 3.3,
+				"bombs": ["FAB-1000 x1", "500sv x1", "500sv x1"],
+				"minBr": 3.7,
+				"bombsHigh": ["FAB-1000 x1", "500sv x2"]
+			}
+		]
+	},
+	{
+		"id": "sb-2m-103u-china",
+		"name": "SB 2M-103U",
+		"country": "China",
+		"rank": 2,
+		"br": 2.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"500sv-brown",
+					"500sv-brown",
+					"500sv-brown",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["500sv x1", "500sv x1", "500sv x1"]
+			}
+		]
+	},
+	{
+		"id": "p1y1-mod-11-china",
+		"name": "P1Y1 mod.11",
+		"country": "China",
+		"rank": 2,
+		"br": 3.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": ["/", "/", "/", "/", "navy-800", "/", "/", "/", "/"],
+				"maxBr": 3.3,
+				"bombs": ["Navy 800 x1"],
+				"minBr": 3.7,
+				"bombsHigh": ["Navy 800 x1"]
+			}
+		]
+	},
+	{
+		"id": "p-47d-23-ra-china",
+		"name": "P-47D-23-RA",
+		"country": "China",
+		"rank": 3,
+		"br": 3.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"an-m65a1-blue",
+					"/",
+					"an-m65a1-blue",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["AN-M65A1 x2"]
+			}
+		]
+	},
+	{
+		"id": "p-47d-30-china",
+		"name": "P-47D-30",
+		"country": "China",
+		"rank": 3,
+		"br": 5.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"an-m65a1-gold",
+					"/",
+					"/",
+					"an-m64a1",
+					"/",
+					"/",
+					"an-m65a1-gold",
+					"/"
+				],
+				"bombs": ["AN-M65A1 x2 + AN-M64A1 x1"]
+			}
+		]
+	},
+	{
+		"id": "p-51d-20-china",
+		"name": "P-51D-20",
+		"country": "China",
+		"rank": 3,
+		"br": 4.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"an-m65a1-blue",
+					"/",
+					"/",
+					"/",
+					"an-m65a1-blue",
+					"/",
+					"/"
+				],
+				"maxBr": 4.7,
+				"bombs": ["AN-M65A1 x2"],
+				"minBr": 5.0,
+				"bombsHigh": ["AN-M65A1 x2"]
+			}
+		]
+	},
+	{
+		"id": "p-51k-china",
+		"name": "P-51K",
+		"country": "China",
+		"rank": 3,
+		"br": 5.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"hvar",
+					"hvar",
+					"hvar",
+					"an-m65a1-blue",
+					"hvar",
+					"/",
+					"hvar",
+					"an-m65a1-blue",
+					"hvar",
+					"hvar",
+					"hvar"
+				],
+				"bombs": ["AN-M65A1 x2 + HVAR x8"]
+			}
+		]
+	},
+	{
+		"id": "b-25j-30-china",
+		"name": "B-25J-30",
+		"country": "China",
+		"rank": 3,
+		"br": 3.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"an-m65a1-dark",
+					"an-m65a1-dark",
+					"an-m65a1-dark",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["AN-M65A1 x2", "AN-M65A1 x1"]
+			}
+		]
+	},
+	{
+		"id": "f-47n-25-re-china",
+		"name": "F-47N-25-RE",
+		"country": "China",
+		"rank": 3,
+		"br": 4.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 8.0,
+				"icons": [
+					"hvar",
+					"hvar",
+					"hvar",
+					"an-m65a1-gold",
+					"hvar",
+					"hvar",
+					"an-m65a1-gold",
+					"hvar",
+					"hvar",
+					"an-m65a1-gold",
+					"hvar",
+					"hvar",
+					"hvar"
+				],
+				"maxBr": 4.7,
+				"bombs": ["AN-M65A1 x2", "AN-M65A1 x1 + HVAR x10"],
+				"minBr": 5.0,
+				"bombsHigh": ["AN-M65A1 x3", "HVAR x10"]
+			}
+		]
+	},
+	{
+		"id": "pb4y-2-china",
+		"name": "PB4Y-2",
+		"country": "China",
+		"rank": 4,
+		"br": 4.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 8,
+				"reward": 4.0,
+				"icons": [
+					"type-a",
+					"type-a",
+					"type-a",
+					"type-a",
+					"/",
+					"type-a",
+					"type-a",
+					"type-a",
+					"type-a"
+				],
+				"maxBr": 4.7,
+				"bombs": [
+					"Type A x1",
+					"Type A x1",
+					"Type A x1",
+					"Type A x1",
+					"Type A x1",
+					"Type A x1",
+					"Type A x1",
+					"Type A x1"
+				],
+				"minBr": 5.0,
+				"bombsHigh": [
+					"Type A x2",
+					"Type A x2",
+					"Type A x2",
+					"Type A x2"
+				]
+			}
+		]
+	},
+	{
+		"id": "tu-2s-1-china",
+		"name": "Tu-2S (1)",
+		"country": "China",
+		"rank": 4,
+		"br": 5.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 6.5,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"1000m-43",
+					"250-2-4x",
+					"1000m-43",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["1000M-43 x1 + 250-2 x2", "1000M-43 x1 + 250-2 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"500m-43",
+					"1000m-43",
+					"/",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["1000M-43 x1 + 500M-43 x1"]
+			}
+		]
+	},
+	{
+		"id": "qing-6",
+		"name": "Qing-6",
+		"country": "China",
+		"rank": 4,
+		"br": 5.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 5.0,
+				"icons": [
+					"250-inc",
+					"250-inc",
+					"500-2",
+					"1500-2",
+					"/",
+					"1500-2",
+					"500-2",
+					"250-inc",
+					"250-inc"
+				],
+				"bombs": [
+					"1500-2 x1 + 500-2 x1",
+					"1500-2 x1 + 500-2 x1",
+					"250-INC x2",
+					"250-INC x2"
+				]
+			},
+			{
+				"bases": 3,
+				"reward": 6.0,
+				"icons": [
+					"250-inc",
+					"250-inc",
+					"250-2",
+					"250-2",
+					"/",
+					"250-2",
+					"250-2",
+					"250-inc",
+					"250-inc"
+				],
+				"bombs": [
+					"250-INC x1 + 250-2 x2",
+					"250-INC x1 + 250-2 x2",
+					"250-INC x2"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 8.3,
+				"icons": [
+					"/",
+					"250-inc",
+					"250-2",
+					"250-2",
+					"/",
+					"250-2",
+					"250-2",
+					"250-inc",
+					"/"
+				],
+				"bombs": ["250-INC x1 + 250-2 x2", "250-INC x1 + 250-2 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"250-2",
+					"250-2",
+					"250-2",
+					"250-2",
+					"/",
+					"250-2",
+					"250-2",
+					"250-2",
+					"250-2"
+				],
+				"bombs": ["250-2 x7", "250-2 x1"]
+			}
+		]
+	},
+	{
+		"id": "f-84g-21-re-china",
+		"name": "F-84G-21-RE",
+		"country": "China",
+		"rank": 5,
+		"br": 7.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"hvar-6x",
+					"hvar-3x",
+					"hvar-3x",
+					"an-m65a1-blue",
+					"/",
+					"an-m65a1-blue",
+					"hvar-3x",
+					"hvar-3x",
+					"hvar-6x"
+				],
+				"maxBr": 7.7,
+				"bombs": ["AN-M65A1 x2 + HVAR x22", "HVAR x2"],
+				"minBr": 8.0,
+				"bombsHigh": ["AN-M65A1 x2 + HVAR x24"]
+			}
+		]
+	},
+	{
+		"id": "tu-4-china",
+		"name": "Tu-4",
+		"country": "China",
+		"rank": 5,
+		"br": 8.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 13,
+				"reward": 2.5,
+				"icons": [
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x",
+					"/",
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x",
+					"250-inc-4x"
+				],
+				"bombs": [
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3",
+					"250-INC x3"
+				]
+			},
+			{
+				"bases": 4,
+				"reward": 3.7,
+				"icons": [
+					"1500-2-teal",
+					"1500-2-teal",
+					"1500-2-teal",
+					"1500-2-teal",
+					"/",
+					"1500-2-teal",
+					"1500-2-teal",
+					"1500-2-teal",
+					"1500-2-teal"
+				],
+				"bombs": ["1500-2 x2", "1500-2 x2", "1500-2 x2", "1500-2 x2"]
+			}
+		]
+	},
+	{
+		"id": "h-5",
+		"name": "H-5",
+		"country": "China",
+		"rank": 5,
+		"br": 8.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 3.9,
+				"icons": [
+					"250-inc",
+					"250-inc",
+					"250-inc",
+					"250-inc",
+					"/",
+					"250-inc",
+					"250-inc",
+					"250-inc",
+					"250-inc"
+				],
+				"bombs": ["250-INC x3", "250-INC x3", "250-INC x2"]
+			}
+		]
+	},
+	{
+		"id": "f-84g-31-re",
+		"name": "F-84G-31-RE",
+		"country": "China",
+		"rank": 5,
+		"br": 7.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"hvar-6x",
+					"hvar-3x",
+					"hvar-3x",
+					"an-m65a1-blue",
+					"/",
+					"an-m65a1-blue",
+					"hvar-3x",
+					"hvar-3x",
+					"hvar-6x"
+				],
+				"maxBr": 7.7,
+				"bombs": ["AN-M65A1 x2 + HVAR x22", "HVAR x2"],
+				"minBr": 8.0,
+				"bombsHigh": ["AN-M65A1 x2 + HVAR x24"]
+			}
+		]
+	},
+	{
+		"id": "f-100a-china",
+		"name": "F-100A",
+		"country": "China",
+		"rank": 6,
+		"br": 9.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"m116a2",
+					"/",
+					"m116a2",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["M116A2 x2"]
+			}
+		]
+	},
+	{
+		"id": "q-5-early",
+		"name": "Q-5 early",
+		"country": "China",
+		"rank": 6,
+		"br": 9.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.1,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"250-4",
+					"250-inc-2x",
+					"/",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 250-4 x1"]
+			}
+		]
+	},
+	{
+		"id": "q-5a",
+		"name": "Q-5A",
+		"country": "China",
+		"rank": 6,
+		"br": 10.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.5,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"130-1-pod",
+					"250-inc-4x",
+					"130-1-pod",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-1 x4", "250-INC x2 + 130-1 x4"]
+			}
+		]
+	},
+	{
+		"id": "f-100f-china",
+		"name": "F-100F",
+		"country": "China",
+		"rank": 6,
+		"br": 9.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.9,
+				"icons": [
+					"/",
+					"blu-27-red",
+					"blu-27-red",
+					"blu-27-red-2x",
+					"/",
+					"blu-27-red-2x",
+					"blu-27-red",
+					"blu-27-red",
+					"/"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"/",
+					"blu-27-red",
+					"blu-27-red",
+					"blu-27-red-2x",
+					"/",
+					"aim-9e-2x",
+					"blu-27-red",
+					"blu-27-red",
+					"/"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"blu-27-red",
+					"blu-27-red",
+					"aim-9e-2x",
+					"/",
+					"aim-9e-2x",
+					"blu-27-red",
+					"blu-27-red",
+					"/"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"/",
+					"/",
+					"blu-27-red",
+					"aim-9e-2x",
+					"/",
+					"aim-9e-2x",
+					"blu-27-red",
+					"/",
+					"/"
+				],
+				"bombs": ["BLU-27 x2"]
+			}
+		]
+	},
+	{
+		"id": "q-5d",
+		"name": "Q-5D",
+		"country": "China",
+		"rank": 6,
+		"br": 10.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 5.3,
+				"icons": [
+					"/",
+					"250-inc",
+					"250-inc",
+					"130-2-pod",
+					"250-inc-4x",
+					"130-2-pod",
+					"130-2-pod",
+					"250-inc",
+					"/"
+				],
+				"bombs": [
+					"250-INC x2 + 130-2 x4",
+					"250-INC x2 + 130-2 x4",
+					"250-INC x2 + 130-2 x4"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 6.6,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"130-2-pod",
+					"250-inc-4x",
+					"130-2-pod",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4", "250-INC x2 + 130-2 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"/",
+					"250-inc",
+					"/",
+					"/",
+					"130-2-pod",
+					"250-inc",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4"]
+			}
+		]
+	},
+	{
+		"id": "f-104g-china",
+		"name": "F-104G",
+		"country": "China",
+		"rank": 7,
+		"br": 10.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"/",
+					"aim-9j",
+					"blu-1",
+					"aim-9j",
+					"/",
+					"aim-9j",
+					"blu-1",
+					"aim-9j",
+					"/"
+				],
+				"bombs": ["BLU-1 x2"]
+			}
+		]
+	},
+	{
+		"id": "f-5a-china",
+		"name": "F-5A",
+		"country": "China",
+		"rank": 7,
+		"br": 10.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9e",
+					"blu-1",
+					"blu-1",
+					"droptank",
+					"blu-1",
+					"blu-1",
+					"aim-9e",
+					"/"
+				],
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"/",
+					"aim-9e",
+					"/",
+					"mk83",
+					"mk84-light",
+					"mk83",
+					"m117",
+					"aim-9e",
+					"/"
+				],
+				"bombs": ["Mk 84 x1 + Mk 83 x2 + M117 x1"]
+			}
+		]
+	},
+	{
+		"id": "f-5e-china",
+		"name": "F-5E",
+		"country": "China",
+		"rank": 7,
+		"br": 11.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"/",
+					"aim-9j-red",
+					"blu-1",
+					"blu-1",
+					"gunpod-30",
+					"blu-1",
+					"blu-1",
+					"aim-9j-red",
+					"/"
+				],
+				"bombs": ["BLU-1 x2", "BLU-1 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"/",
+					"aim-9j-red",
+					"/",
+					"mk83",
+					"mk84-light",
+					"mk83",
+					"m117",
+					"aim-9j-red",
+					"/"
+				],
+				"bombs": ["Mk 84 x1 + Mk 83 x2 + M117 x1"]
+			}
+		]
+	},
+	{
+		"id": "j-8b",
+		"name": "J-8B",
+		"country": "China",
+		"rank": 7,
+		"br": 11.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"/",
+					"/",
+					"500-4",
+					"pl-5b-white",
+					"250-4-6x",
+					"pl-5b-white",
+					"500-4",
+					"/",
+					"/"
+				],
+				"bombs": ["500-4 x2 + 250-4 x6"]
+			}
+		]
+	},
+	{
+		"id": "q-5l",
+		"name": "Q-5L",
+		"country": "China",
+		"rank": 7,
+		"br": 10.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 3,
+				"reward": 5.2,
+				"icons": [
+					"/",
+					"250-inc",
+					"250-inc",
+					"130-2-pod",
+					"250-inc-4x",
+					"130-2-pod",
+					"130-2-pod",
+					"250-inc",
+					"/"
+				],
+				"bombs": [
+					"250-INC x2 + 130-2 x4",
+					"250-INC x2 + 130-2 x4",
+					"250-INC x2 + 130-2 x4"
+				]
+			},
+			{
+				"bases": 2,
+				"reward": 5.5,
+				"icons": [
+					"/",
+					"/",
+					"/",
+					"130-2-pod",
+					"250-inc-4x",
+					"130-2-pod",
+					"/",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4", "250-INC x2 + 130-2 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 8.1,
+				"icons": [
+					"/",
+					"/",
+					"250-inc",
+					"/",
+					"/",
+					"130-2-pod",
+					"250-inc",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4"]
+			}
+		]
+	},
+	{
+		"id": "jh-7",
+		"name": "JH-7",
+		"country": "China",
+		"rank": 7,
+		"br": 11.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.2,
+				"icons": [
+					"pl-5eii",
+					"500-4-2x",
+					"500-4-2x",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"500-4-2x",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4", "500-4 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 8.1,
+				"icons": [
+					"pl-5eii",
+					"droptank",
+					"500-4-2x",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"droptank",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "a-5c-china",
+		"name": "A-5C",
+		"country": "China",
+		"rank": 7,
+		"br": 11.0,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 6.3,
+				"icons": [
+					"/",
+					"r-550-1",
+					"/",
+					"130-2-pod",
+					"250-inc-4x",
+					"130-2-pod",
+					"/",
+					"r-550-1",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4", "250-INC x2 + 130-2 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 10,
+				"icons": [
+					"/",
+					"r-550-1",
+					"250-inc",
+					"130-2-pod",
+					"/",
+					"/",
+					"250-inc",
+					"r-550-1",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4"]
+			}
+		]
+	},
+	{
+		"id": "j-7d",
+		"name": "J-7D",
+		"country": "China",
+		"rank": 7,
+		"br": 10.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"/",
+					"130-2-pod",
+					"250-inc",
+					"droptank",
+					"250-inc",
+					"pl-5b",
+					"/",
+					"/"
+				],
+				"bombs": ["250-INC x2 + 130-2 x4"]
+			}
+		]
+	},
+	{
+		"id": "f-16a-mlu-china",
+		"name": "F-16A MLU",
+		"country": "China",
+		"rank": 8,
+		"br": 13.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 5.6,
+				"icons": [
+					"aim-9l",
+					"aim-9l",
+					"aim-120a",
+					"mk84-light",
+					"droptank",
+					"mk84-light",
+					"mk82-3x",
+					"aim-9l",
+					"aim-9l"
+				],
+				"bombs": ["Mk 84 x2 + Mk 82 x1", "Mk 82 x2"]
+			}
+		]
+	},
+	{
+		"id": "j-8f",
+		"name": "J-8F",
+		"country": "China",
+		"rank": 8,
+		"br": 13.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.4,
+				"icons": [
+					"/",
+					"pl-5eii",
+					"500-4",
+					"pl-5eii",
+					"250-4-6x",
+					"pl-5eii",
+					"500-4",
+					"pl-5eii",
+					"/"
+				],
+				"bombs": ["500-4 x2 + 250-4 x6"]
+			}
+		]
+	},
+	{
+		"id": "j-10a",
+		"name": "J-10A",
+		"country": "China",
+		"rank": 8,
+		"br": 14.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"pl-8b",
+					"pl-12-2x",
+					"500-4",
+					"250-4",
+					"250-4",
+					"500-4",
+					"250-4",
+					"250-4",
+					"500-4",
+					"pl-12-2x",
+					"pl-8b"
+				],
+				"bombs": ["500-4 x3 + 250-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "jh-7a",
+		"name": "JH-7A",
+		"country": "China",
+		"rank": 8,
+		"br": 12.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.2,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii",
+					"500-4-2x",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"500-4-2x",
+					"pl-5eii",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4", "500-4 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 8.1,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii",
+					"droptank",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"droptank",
+					"pl-5eii",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "jh-7a2",
+		"name": "JH-7A2",
+		"country": "China",
+		"rank": 8,
+		"br": 13.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 5.2,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii-2x",
+					"pl-12",
+					"500-4-2x",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"500-4-2x",
+					"pl-12",
+					"pl-5eii-2x",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4", "500-4 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 8.1,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii-2x",
+					"pl-12",
+					"droptank",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"droptank",
+					"pl-12",
+					"pl-5eii-2x",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "j-11",
+		"name": "J-11",
+		"country": "China",
+		"rank": 8,
+		"br": 13.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.9,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"zb-500",
+					"zb-500",
+					"/",
+					"zb-500",
+					"zb-500",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"r27er",
+					"zb-500",
+					"/",
+					"zb-500",
+					"r27er",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"r27er",
+					"r27er",
+					"/",
+					"r27er",
+					"r27er",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"r27er",
+					"r27er",
+					"/",
+					"r27er",
+					"r27er",
+					"r27er",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2"]
+			}
+		]
+	},
+	{
+		"id": "j-11a",
+		"name": "J-11A",
+		"country": "China",
+		"rank": 8,
+		"br": 13.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.9,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"zb-500",
+					"zb-500",
+					"/",
+					"zb-500",
+					"zb-500",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"rvv-ae",
+					"zb-500",
+					"/",
+					"zb-500",
+					"rvv-ae",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"rvv-ae",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"rvv-ae",
+					"zb-500-2x",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"r73-red",
+					"r73-red",
+					"zb-500-2x",
+					"rvv-ae",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"rvv-ae",
+					"rvv-ae",
+					"r73-red",
+					"r73-red"
+				],
+				"bombs": ["ZB-500 x2"]
+			}
+		]
+	},
+	{
+		"id": "j-11b",
+		"name": "J-11B",
+		"country": "China",
+		"rank": 8,
+		"br": 14.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.2,
+				"icons": [
+					"pl-8b-red",
+					"500-4",
+					"500-4-2x",
+					"500-4",
+					"pl-12",
+					"/",
+					"pl-12",
+					"500-4",
+					"500-4-2x",
+					"500-4",
+					"pl-8b-red"
+				],
+				"bombs": ["500-4 x4", "500-4 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.5,
+				"icons": [
+					"pl-8b-red",
+					"pl-8b-red",
+					"500-4-2x",
+					"pl-12",
+					"pl-12",
+					"/",
+					"pl-12",
+					"pl-12",
+					"500-4-2x",
+					"pl-8b-red",
+					"pl-8b-red"
+				],
+				"bombs": ["500-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "jh-7a-prot",
+		"name": "JH-7A Prot.",
+		"country": "China",
+		"rank": 8,
+		"br": 12.3,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 6.3,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii",
+					"500-4-2x",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"500-4-2x",
+					"pl-5eii",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4", "500-4 x4"]
+			},
+			{
+				"bases": 1,
+				"reward": 9.8,
+				"icons": [
+					"pl-5eii",
+					"pl-5eii",
+					"droptank",
+					"500-4-2x",
+					"/",
+					"droptank",
+					"/",
+					"500-4-2x",
+					"droptank",
+					"pl-5eii",
+					"pl-5eii"
+				],
+				"bombs": ["500-4 x4"]
+			}
+		]
+	},
+	{
+		"id": "jf-17",
+		"name": "JF-17",
+		"country": "China",
+		"rank": 8,
+		"br": 13.3,
+		"premium": false,
+		"squadron": true,
+		"variants": [
+			{
+				"bases": 1,
+				"reward": 8.0,
+				"icons": [
+					"/",
+					"pl-5eii-red",
+					"sd-10a",
+					"mk84-light",
+					"mk82",
+					"mk84-light",
+					"sd-10a",
+					"pl-5eii-red",
+					"/"
+				],
+				"bombs": ["Mk 84 x2 + Mk 82 x1"]
+			}
+		]
+	},
+	{
+		"id": "su-30mkk",
+		"name": "Su-30MKK",
+		"country": "China",
+		"rank": 8,
+		"br": 13.7,
+		"premium": true,
+		"variants": [
+			{
+				"bases": 5,
+				"reward": 3.3,
+				"icons": [
+					"pl-8b-yellow",
+					"pl-8b-yellow",
+					"zb-500-2x",
+					"fab-1500",
+					"zb-500",
+					"zb-500",
+					"/",
+					"zb-500",
+					"zb-500",
+					"fab-1500",
+					"zb-500-2x",
+					"pl-8b-yellow",
+					"pl-8b-yellow"
+				],
+				"bombs": [
+					"FAB-1500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2",
+					"ZB-500 x2"
+				]
+			},
+			{
+				"bases": 4,
+				"reward": 3.6,
+				"icons": [
+					"pl-8b-yellow",
+					"pl-8b-yellow",
+					"zb-500-2x",
+					"fab-1500",
+					"zb-500",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"zb-500",
+					"fab-1500",
+					"zb-500-2x",
+					"pl-8b-yellow",
+					"pl-8b-yellow"
+				],
+				"bombs": ["FAB-1500 x2", "ZB-500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 3,
+				"reward": 4.0,
+				"icons": [
+					"pl-8b-yellow",
+					"pl-8b-yellow",
+					"zb-500-2x",
+					"fab-1500",
+					"rvv-ae",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"rvv-ae",
+					"fab-1500",
+					"zb-500-2x",
+					"pl-8b-yellow",
+					"pl-8b-yellow"
+				],
+				"bombs": ["FAB-1500 x2", "ZB-500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 2,
+				"reward": 4.8,
+				"icons": [
+					"pl-8b-yellow",
+					"pl-8b-yellow",
+					"rvv-ae",
+					"fab-1500",
+					"rvv-ae",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"rvv-ae",
+					"fab-1500",
+					"zb-500-2x",
+					"pl-8b-yellow",
+					"pl-8b-yellow"
+				],
+				"bombs": ["FAB-1500 x2", "ZB-500 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 7.5,
+				"icons": [
+					"pl-8b-yellow",
+					"pl-8b-yellow",
+					"rvv-ae",
+					"fab-1500",
+					"rvv-ae",
+					"rvv-ae",
+					"/",
+					"rvv-ae",
+					"rvv-ae",
+					"fab-1500",
+					"rvv-ae",
+					"pl-8b-yellow",
+					"pl-8b-yellow"
+				],
+				"bombs": ["FAB-1500 x2"]
+			}
+		]
+	},
+	{
+		"id": "f-16v",
+		"name": "F-16V",
+		"country": "China",
+		"rank": 9,
+		"br": 14.3,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 4,
+				"reward": 2.9,
+				"icons": [
+					"aim-120c",
+					"aim-120c",
+					"blu-27-2x-pod",
+					"blu-27-red-dark-2x",
+					"/",
+					"droptank",
+					"/",
+					"blu-27-red-dark-2x",
+					"blu-27-2x-pod",
+					"aim-120c",
+					"aim-120c"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 3,
+				"reward": 3.3,
+				"icons": [
+					"aim-120c",
+					"aim-120c",
+					"aim-120c",
+					"blu-27-red-dark-2x",
+					"/",
+					"droptank",
+					"/",
+					"blu-27-red-dark-2x",
+					"blu-27-2x-pod",
+					"aim-120c",
+					"aim-120c"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 2,
+				"reward": 4.0,
+				"icons": [
+					"aim-120c",
+					"aim-120c",
+					"aim-120c",
+					"blu-27-red-dark-2x",
+					"/",
+					"droptank",
+					"/",
+					"blu-27-red-dark-2x",
+					"aim-120c",
+					"aim-120c",
+					"aim-120c"
+				],
+				"bombs": ["BLU-27 x2", "BLU-27 x2"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.1,
+				"icons": [
+					"aim-120c",
+					"aim-120c",
+					"aim-120c",
+					"blu-27-red-dark-2x",
+					"/",
+					"droptank",
+					"/",
+					"/",
+					"aim-120c",
+					"aim-120c",
+					"aim-120c"
+				],
+				"bombs": ["BLU-27 x2"]
+			}
+		]
+	},
+	{
+		"id": "j-10c",
+		"name": "J-10C",
+		"country": "China",
+		"rank": 9,
+		"br": 14.7,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.1,
+				"icons": [
+					"pl-8b",
+					"gb3-3x",
+					"gb1000",
+					"gb3",
+					"targeting-pod",
+					"500-4",
+					"gb3",
+					"gb3",
+					"gb1000",
+					"gb3-3x",
+					"pl-8b"
+				],
+				"bombs": ["GB1000 x2 + GB3 x1", "500-4 x1 + GB3 x8"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.6,
+				"icons": [
+					"pl-8b",
+					"pl-12a-2x",
+					"gb1000",
+					"/",
+					"targeting-pod",
+					"pl-12a-2x",
+					"gb3",
+					"/",
+					"gb1000",
+					"pl-12a-2x",
+					"pl-8b"
+				],
+				"bombs": ["GB1000 x2 + GB3 x1"]
+			}
+		]
+	},
+	{
+		"id": "j-16",
+		"name": "J-16",
+		"country": "China",
+		"rank": 9,
+		"br": 15.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 3.9,
+				"icons": [
+					"pl-8b-red",
+					"pl-12",
+					"500-4-2x",
+					"gb1000",
+					"pl-12",
+					"gb1000",
+					"/",
+					"pl-12",
+					"pl-12",
+					"gb1000",
+					"500-4-2x",
+					"pl-12",
+					"pl-8b-red"
+				],
+				"bombs": ["GB1000 x2 + 500-4 x1", "GB1000 x1 + 500-4 x3"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.6,
+				"icons": [
+					"pl-8b-red",
+					"pl-12",
+					"pl-12",
+					"gb1000",
+					"pl-12",
+					"pl-12",
+					"/",
+					"gb-3",
+					"pl-12",
+					"gb1000",
+					"pl-12",
+					"pl-12",
+					"pl-8b-red"
+				],
+				"bombs": ["GB1000 x2 + GB3 x1"]
+			}
+		]
+	},
+	{
+		"id": "j-15t",
+		"name": "J-15T",
+		"country": "China",
+		"rank": 9,
+		"br": 15.0,
+		"premium": false,
+		"variants": [
+			{
+				"bases": 2,
+				"reward": 4.1,
+				"icons": [
+					"pl-8b-red",
+					"pl-8b-red",
+					"gb3-3x",
+					"gb1000",
+					"targeting-pod",
+					"500-4",
+					"/",
+					"500-4",
+					"500-4",
+					"gb1000",
+					"pl-12a-2x",
+					"gb3",
+					"pl-8b-red"
+				],
+				"bombs": ["500-4 x3 + GB3 x3", "GB1000 x2 + GB3 x1"]
+			},
+			{
+				"bases": 1,
+				"reward": 6.6,
+				"icons": [
+					"pl-8b-red",
+					"pl-8b-red",
+					"pl-12a-2x",
+					"gb1000",
+					"targeting-pod",
+					"pl-12a",
+					"/",
+					"pl-12a",
+					"pl-12a",
+					"gb1000",
+					"pl-12a-2x",
+					"gb3",
+					"pl-8b-red"
+				],
+				"bombs": ["GB1000 x2 + GB3 x1"]
+			}
+		]
+	}
+]
