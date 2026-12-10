@@ -275,7 +275,7 @@
 		]
 	},
 	{
-		"id": "p-51k-china",
+		"id": "p-51k",
 		"name": "P-51K",
 		"country": "China",
 		"rank": 3,
@@ -329,7 +329,7 @@
 		]
 	},
 	{
-		"id": "f-47n-25-re-china",
+		"id": "f-47n-25-re",
 		"name": "F-47N-25-RE",
 		"country": "China",
 		"rank": 3,
@@ -643,7 +643,7 @@
 		]
 	},
 	{
-		"id": "f-84g-31-re",
+		"id": "f-84g-31-re-china-prem",
 		"name": "F-84G-31-RE",
 		"country": "China",
 		"rank": 5,
@@ -1124,7 +1124,7 @@
 		]
 	},
 	{
-		"id": "a-5c-china",
+		"id": "a-5c",
 		"name": "A-5C",
 		"country": "China",
 		"rank": 7,
@@ -1579,7 +1579,7 @@
 	},
 	{
 		"id": "jh-7a-prot",
-		"name": "JH-7A Prot.",
+		"name": "JH-7A Prototype",
 		"country": "China",
 		"rank": 8,
 		"br": 12.3,

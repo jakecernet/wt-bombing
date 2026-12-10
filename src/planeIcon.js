@@ -7,6 +7,7 @@ const NATION_DIR = {
 	USSR: "ussr",
 	UK: "uk",
 	Japan: "japan",
+    China: "china",
 };
 
 export const planeIconSrc = (plane) =>
